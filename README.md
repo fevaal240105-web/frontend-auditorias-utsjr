@@ -140,3 +140,8 @@ El repositorio está enlazado con **Vercel**. Cada push a `main` dispara un depl
 ---
 
 *Proyecto desarrollado con fines de demostración institucional para la UTSJR · 2026.*
+
+---
+
+> **CI/CD activo:** este repositorio está enlazado con Vercel; cada push a `main` genera un deployment automático en https://frontend-auditorias-utsjr.vercel.app.
+
