@@ -45,16 +45,31 @@ const handleExportarPDF = () => {
   setGenerandoPdf(true);
   try {
     const doc = new jsPDF();
+    // Encabezado RaNaLu Labs
+    doc.setFillColor(42, 46, 35);
+    doc.rect(0, 0, 210, 26, 'F');
+    doc.setFillColor(135, 168, 61);
+    doc.rect(0, 26, 210, 2.5, 'F');
+    doc.setTextColor(230, 233, 215);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(13);
+    doc.text('SGAA UTSJR · RaNaLu Labs', 14, 11);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(9);
+    doc.text('Pequeños saltos, grandes soluciones', 14, 18);
+
+    doc.setTextColor(24, 27, 20);
     doc.setFontSize(16);
-    doc.text('Universidad Tecnológica de San Juan del Río', 14, 20);
+    doc.text('Universidad Tecnológica de San Juan del Río', 14, 40);
     doc.setFontSize(12);
-    doc.text('Reporte Ejecutivo de Auditoría Interna (ISO 9001 / CACEI)', 14, 28);
-    doc.line(14, 32, 196, 32);
+    doc.text('Reporte Ejecutivo de Auditoría Interna (ISO 9001 / CACEI)', 14, 48);
+    doc.setDrawColor(135, 168, 61);
+    doc.line(14, 52, 196, 52);
     doc.setFontSize(10);
-    doc.text(`Fecha de emisión: ${new Date().toLocaleDateString('es-MX')}`, 14, 42);
-    doc.text(`Auditoría: ${auditoriaActiva.nombre || auditoriaActiva.titulo || 'Auditoría Interna'}`, 14, 49);
-    doc.text(`Área / Proceso: ${auditoriaActiva.area || auditoriaActiva.proceso || 'UTSJR'}`, 14, 56);
-    doc.text(`Estado: ${auditoriaActiva.estado || 'Activa'}`, 14, 63);
+    doc.text(`Fecha de emisión: ${new Date().toLocaleDateString('es-MX')}`, 14, 62);
+    doc.text(`Auditoría: ${auditoriaActiva.nombre || auditoriaActiva.titulo || 'Auditoría Interna'}`, 14, 69);
+    doc.text(`Área / Proceso: ${auditoriaActiva.area || auditoriaActiva.proceso || 'UTSJR'}`, 14, 76);
+    doc.text(`Estado: ${auditoriaActiva.estado || 'Activa'}`, 14, 83);
     doc.save(`Reporte_${auditoriaActiva.id || 'Auditoria'}_UTSJR.pdf`);
   } catch (error) {
     console.error('Error al generar PDF:', error);

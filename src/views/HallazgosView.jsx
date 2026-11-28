@@ -582,8 +582,8 @@ export function HallazgosView() {
                             onClick={() => setHallazgoAEliminar(item)}
                             aria-label={`Eliminar hallazgo ${item.id}`}
                           >
-                            <Trash2 size={14} aria-hidden="true" color="#B91C1C" />
-                            <span style={{ color: '#B91C1C' }}>Eliminar</span>
+                            <Trash2 size={14} aria-hidden="true" color="#7A2E1E" />
+                            <span style={{ color: '#7A2E1E' }}>Eliminar</span>
                           </button>
                         </div>
                       </td>

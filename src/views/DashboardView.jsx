@@ -68,7 +68,7 @@ export function DashboardView() {
             type="button"
             className="btn btn-secondary"
             onClick={() => navigate('/evidencias')}
-            aria-label="Subir una nueva evidencia al gestor"
+            aria-label="Subir Evidencia: abrir el gestor de evidencias"
           >
             <FolderCheck size={16} aria-hidden="true" />
             <span>Subir Evidencia</span>
@@ -77,7 +77,7 @@ export function DashboardView() {
             type="button"
             className="btn btn-primary"
             onClick={() => navigate('/reportes')}
-            aria-label="Generar reporte ejecutivo consolidado"
+            aria-label="Generar Reporte: resumen ejecutivo consolidado"
           >
             <FileText size={16} aria-hidden="true" />
             <span>Generar Reporte</span>
@@ -85,25 +85,26 @@ export function DashboardView() {
         </div>
       </header>
 
-      {/* Tarjeta de bienvenida personalizada */}
-      <div
-        className="card"
-        style={{
-          background: 'linear-gradient(135deg, #003366 0%, #004E98 100%)',
-          color: '#FFFFFF',
-          marginBottom: '24px',
-          border: 'none',
-        }}
-      >
+      {/* Tarjeta de bienvenida personalizada (identidad RaNaLu Labs) */}
+      <div className="card welcome">
+        <svg className="circuit-decor" viewBox="0 0 400 200" fill="none" aria-hidden="true" focusable="false">
+          <path d="M400 20H300l-40 40H210M400 80h-70l-45 45v60M40 180h90l35-35h120" stroke="#A8BB9A" strokeWidth="1.4" />
+          <circle cx="300" cy="20" r="4" fill="#87A83D" />
+          <circle cx="210" cy="60" r="4" fill="#87A83D" />
+          <circle cx="330" cy="80" r="4" fill="#87A83D" />
+          <circle cx="285" cy="185" r="4" fill="#87A83D" />
+          <circle cx="130" cy="180" r="4" fill="#87A83D" />
+          <circle cx="265" cy="145" r="4" fill="#87A83D" />
+        </svg>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px' }}>
           <div>
-            <span style={{ fontSize: '0.82rem', textTransform: 'uppercase', letterSpacing: '0.08em', color: '#93C5FD' }}>
+            <span style={{ fontSize: '0.82rem', textTransform: 'uppercase', letterSpacing: '0.08em', color: '#A8BB9A' }}>
               Sesión activa de {user?.rol}
             </span>
             <h2 style={{ fontSize: '1.3rem', margin: '4px 0 6px', color: '#FFFFFF' }}>
               Bienvenido(a), {user?.nombre}
             </h2>
-            <p style={{ margin: 0, fontSize: '0.9rem', color: '#E2E8F0' }}>
+            <p style={{ margin: 0, fontSize: '0.9rem', color: '#E6E9D7' }}>
               Departamento asignado: <strong>{user?.departamento}</strong>. Todas las métricas reflejan el ciclo institucional 2026.
             </p>
           </div>
@@ -120,7 +121,7 @@ export function DashboardView() {
                 fontWeight: 600,
               }}
             >
-              <Sparkles size={16} color="#FDE047" aria-hidden="true" />
+              <Sparkles size={16} color="#B5B86B" aria-hidden="true" />
               <span>Ciclo de Acreditación Activo</span>
             </span>
           </div>
@@ -195,7 +196,7 @@ export function DashboardView() {
               type="button"
               className="btn btn-sm btn-secondary"
               onClick={() => navigate('/evidencias')}
-              aria-label="Ver gestor de evidencias y criterios pendientes"
+              aria-label="Ver Gestor: evidencias y criterios pendientes"
             >
               <span>Ver Gestor</span>
               <ArrowRight size={14} aria-hidden="true" />
@@ -240,7 +241,7 @@ export function DashboardView() {
                     type="button"
                     className="btn btn-sm btn-primary"
                     onClick={() => navigate(`/evidencias?criterioId=${crit.id}`)}
-                    aria-label={`Gestionar evidencia para el criterio ${crit.nombre}`}
+                    aria-label={`Atender en 1 Clic: criterio ${crit.nombre}`}
                   >
                     <PlusCircle size={14} aria-hidden="true" />
                     <span>Atender en 1 Clic</span>
@@ -262,7 +263,7 @@ export function DashboardView() {
               type="button"
               className="btn btn-sm btn-secondary"
               onClick={() => navigate('/auditorias')}
-              aria-label="Ver todas las auditorías institucionales"
+              aria-label="Ver Todas: auditorías institucionales"
             >
               <span>Ver Todas</span>
               <ArrowRight size={14} aria-hidden="true" />

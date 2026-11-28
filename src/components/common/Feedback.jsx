@@ -16,16 +16,16 @@ export function ToastContainer() {
         <div key={t.id} className={`toast ${t.type || 'info'}`} role="status" aria-live="polite">
           <div className="toast-content">
             {t.type === 'success' && (
-              <CheckCircle2 size={20} color="#008F39" aria-hidden="true" />
+              <CheckCircle2 size={20} color="#3F5219" aria-hidden="true" />
             )}
             {t.type === 'danger' && (
-              <AlertCircle size={20} color="#B91C1C" aria-hidden="true" />
+              <AlertCircle size={20} color="#7A2E1E" aria-hidden="true" />
             )}
             {t.type === 'warning' && (
-              <AlertTriangle size={20} color="#B45309" aria-hidden="true" />
+              <AlertTriangle size={20} color="#7A2E1E" aria-hidden="true" />
             )}
             {(!t.type || t.type === 'info') && (
-              <Info size={20} color="#003366" aria-hidden="true" />
+              <Info size={20} color="#2A2E23" aria-hidden="true" />
             )}
             <div>
               <span className="toast-title">{t.title}</span>
@@ -98,7 +98,7 @@ export function ConfirmModal({
           <h2 id="modal-confirm-title" className="modal-title">
             <AlertTriangle
               size={22}
-              color={variant === 'danger' ? '#B91C1C' : '#003366'}
+              color={variant === 'danger' ? '#7A2E1E' : '#2A2E23'}
               aria-hidden="true"
             />
             <span>{title}</span>

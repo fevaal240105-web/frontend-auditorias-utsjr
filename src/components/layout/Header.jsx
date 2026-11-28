@@ -67,7 +67,7 @@ export function Header({ onToggleSidebar }) {
             Universidad Tecnológica de San Juan del Río
           </span>
           <span className="header-institution-sub">
-            Sistema Institucional de Calidad y Acreditación (ISO 9001 / CACEI)
+            SGAA UTSJR · RaNaLu Labs — ISO 9001 / CACEI
           </span>
         </div>
       </div>
@@ -79,7 +79,7 @@ export function Header({ onToggleSidebar }) {
           role="group"
           aria-label="Control de tamaño de texto"
         >
-          <Type size={16} aria-hidden="true" color="#0A2E5C" />
+          <Type size={16} aria-hidden="true" color="#3F5219" />
           {SCALE_OPTIONS.map((option) => (
             <button
               key={option.key}

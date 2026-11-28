@@ -11,6 +11,7 @@ import {
   WifiOff,
 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
+import { RaNaLuLogo } from '../common/RaNaLuLogo';
 
 export function Sidebar({ isOpen, onClose }) {
   const { serverStatus, pingServer } = useApp();
@@ -50,17 +51,14 @@ export function Sidebar({ isOpen, onClose }) {
     >
       <div className="sidebar-brand">
         <div className="sidebar-logo">
-          <img
-            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A2E5C'/%3E%3Cpath d='M16 20h32v6H16zm0 10h24v6H16zm0 10h18v6H16z' fill='%23ffffff'/%3E%3Ccircle cx='46' cy='43' r='9' fill='%23008F39'/%3E%3Cpath d='M42 43l3 3 5-6' stroke='%23ffffff' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
-            alt="Logotipo institucional de la Universidad Tecnológica de San Juan del Río"
-            width="44"
-            height="44"
-            className="sidebar-logo-img"
-          />
+          <RaNaLuLogo className="sidebar-logo-img" size={44} />
         </div>
         <div className="sidebar-brand-text">
           <h1>SGAA UTSJR</h1>
-          <span>Auditorías Académicas</span>
+          <span className="brand-signature" style={{ fontSize: '0.74rem', marginTop: '2px' }}>
+            RaNaLu Labs
+          </span>
+          <span>Pequeños saltos, grandes soluciones</span>
         </div>
       </div>
 
@@ -92,13 +90,13 @@ export function Sidebar({ isOpen, onClose }) {
           <div className="api-status-row">
             {serverStatus.online ? (
               <>
-                <Wifi size={17} color="#008F39" aria-hidden="true" />
-                <span style={{ color: '#86EFAC' }}>API en línea</span>
+                <Wifi size={17} color="#87A83D" aria-hidden="true" />
+                <span style={{ color: '#87A83D' }}>API en línea</span>
               </>
             ) : (
               <>
-                <WifiOff size={17} color="#FBBF24" aria-hidden="true" />
-                <span style={{ color: '#FDE68A' }}>Modo Mock Activo</span>
+                <WifiOff size={17} color="#B5B86B" aria-hidden="true" />
+                <span style={{ color: '#E6E9D7' }}>Modo Mock Activo</span>
               </>
             )}
           </div>
@@ -116,6 +114,9 @@ export function Sidebar({ isOpen, onClose }) {
             <RefreshCw size={13} aria-hidden="true" />
             <span>Verificar Conexión</span>
           </button>
+          <span className="brand-motto" style={{ color: '#A8BB9A', fontSize: '0.7rem' }}>
+            SGAA UTSJR · RaNaLu Labs
+          </span>
         </div>
       </div>
     </aside>

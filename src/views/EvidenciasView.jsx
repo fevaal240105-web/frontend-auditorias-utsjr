@@ -252,7 +252,7 @@ export function EvidenciasView() {
                 onClick={() => fileInputRef.current?.click()}
                 tabIndex="0"
                 role="button"
-                aria-label="Zona de arrastre de archivos. Presiona Enter o barra espaciadora para seleccionar un archivo."
+                aria-describedby="dropzone-help dropzone-help-keyboard"
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault();
@@ -266,9 +266,12 @@ export function EvidenciasView() {
                 <div style={{ fontWeight: 700, color: 'var(--utsjr-navy)' }}>
                   Arrastra y suelta tu archivo aquí, o haz clic para explorar
                 </div>
-                <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)' }}>
+                <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)' }} id="dropzone-help">
                   Formatos admitidos: <strong>.PDF, .DOCX, .XLSX</strong> (Máximo 10 MB)
                 </div>
+                <span id="dropzone-help-keyboard" className="sr-only">
+                  Presiona Enter o barra espaciadora para seleccionar un archivo.
+                </span>
 
                 <input
                   ref={fileInputRef}
@@ -286,7 +289,7 @@ export function EvidenciasView() {
               {selectedFile && (
                 <div className="file-preview-box" role="status">
                   <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                    <FileCheck2 size={24} color="#008F39" aria-hidden="true" />
+                    <FileCheck2 size={24} color="#3F5219" aria-hidden="true" />
                     <div>
                       <strong style={{ fontSize: '0.9rem', color: 'var(--text-primary)', display: 'block' }}>
                         {selectedFile.name}
@@ -445,7 +448,7 @@ export function EvidenciasView() {
                   <tr key={item.id}>
                     <td>
                       <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                        <FileText size={18} color="#003366" aria-hidden="true" />
+                        <FileText size={18} color="#2A2E23" aria-hidden="true" />
                         <div>
                           <strong>{item.archivo}</strong>
                           {item.observacion && (
@@ -484,7 +487,7 @@ export function EvidenciasView() {
                                 type="button"
                                 className="btn btn-sm btn-outline-danger"
                                 onClick={() => updateEvidenciaStatus(item.id, 'No Conformidad')}
-                                aria-label={`Marcar no conformidad para evidencia ${item.archivo}`}
+                                aria-label={`No Conf.: marcar no conformidad de ${item.archivo}`}
                               >
                                 <AlertCircle size={14} aria-hidden="true" />
                                 <span>No Conf.</span>
@@ -499,8 +502,8 @@ export function EvidenciasView() {
                           onClick={() => setEvidenciaAEliminar(item)}
                           aria-label={`Eliminar evidencia ${item.archivo}`}
                         >
-                          <Trash2 size={14} aria-hidden="true" color="#B91C1C" />
-                          <span style={{ color: '#B91C1C' }}>Eliminar</span>
+                          <Trash2 size={14} aria-hidden="true" color="#7A2E1E" />
+                          <span style={{ color: '#7A2E1E' }}>Eliminar</span>
                         </button>
                       </div>
                     </td>

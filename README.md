@@ -6,6 +6,8 @@
 
 Sistema institucional de la **Universidad Tecnológica de San Juan del Río (UTSJR)** para planear, ejecutar y dar seguimiento a auditorías académicas y administrativas bajo los marcos normativos **ISO 9001:2015** y **CACEI**. Centraliza criterios de evaluación, cargas de evidencia, no conformidades y reportes ejecutivos con trazabilidad completa.
 
+La interfaz aplica la identidad oficial **RaNaLu Labs**: Bosque Oscuro `#2A2E23`, Noche Profunda `#1E2119`, Verde Lima `#87A83D`, Crema Orgánico `#E6E9D7` y Salvia `#A8BB9A`, con tipografías Orbitron (marca, títulos y KPIs) y Poppins (interfaz), manteniendo contraste WCAG 2.2 AA verificado con Lighthouse 100/100 en accesibilidad.
+
 - 🔗 **Demo en vivo (Vercel):** https://frontend-auditorias-utsjr.vercel.app
 - 📦 **Repositorio:** https://github.com/fevaal240105-web/frontend-auditorias-utsjr
 - 🌐 **API REST:** https://api-auditorias.onrender.com

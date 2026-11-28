@@ -89,7 +89,7 @@ export function Layout() {
 
                 return (
                   <li key={routeTo}>
-                    <ChevronRight size={14} aria-hidden="true" color="#94A3B8" />
+                    <ChevronRight size={14} aria-hidden="true" color="#8E9B7A" />
                     {isLast ? (
                       <span aria-current="page">{label}</span>
                     ) : (

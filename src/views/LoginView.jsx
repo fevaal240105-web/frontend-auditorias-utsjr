@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
-  Building2,
   Lock,
   Mail,
   ShieldCheck,
@@ -13,6 +12,7 @@ import {
   HelpCircle,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { RaNaLuLogo } from '../components/common/RaNaLuLogo';
 import { DEMO_USERS, ROLES } from '../data/mockData';
 
 export function LoginView() {
@@ -92,17 +92,30 @@ export function LoginView() {
         Saltar al formulario de acceso
       </a>
 
-      {/* Hero Panel UTSJR */}
+      {/* Hero Panel RaNaLu Labs · UTSJR */}
       <section className="login-hero" aria-label="Información institucional de la UTSJR">
+        {/* Detalle orgánico-digital: líneas y nodos de circuito */}
+        <svg className="circuit-decor" viewBox="0 0 360 640" fill="none" aria-hidden="true" focusable="false">
+          <path d="M340 40H250l-40 40h-70M360 120h-90l-50 50v90M20 480h110l40-40h120" stroke="#A8BB9A" strokeWidth="1.4" />
+          <circle cx="250" cy="40" r="4" fill="#87A83D" />
+          <circle cx="140" cy="80" r="4" fill="#87A83D" />
+          <circle cx="270" cy="120" r="4" fill="#87A83D" />
+          <circle cx="220" cy="260" r="4" fill="#87A83D" />
+          <circle cx="130" cy="480" r="4" fill="#87A83D" />
+          <circle cx="270" cy="440" r="4" fill="#87A83D" />
+          <circle cx="32" cy="32" r="70" stroke="#87A83D" strokeWidth="1" opacity="0.5" />
+        </svg>
+
         <div>
           <div className="login-hero-badge">
-            <Building2 size={18} aria-hidden="true" />
-            <span>Portal Institucional UTSJR</span>
+            <RaNaLuLogo size={24} />
+            <span>SGAA UTSJR · RaNaLu Labs</span>
           </div>
 
           <h1>
             Sistema Web de Gestión y Automatización de Auditorías Académicas y Administrativas
           </h1>
+          <span className="brand-motto">Pequeños saltos, grandes soluciones</span>
           <p>
             Plataforma centralizada para la planeación, recolección de evidencias, evaluación de
             criterios normativos (ISO 9001:2015 y CACEI) y control de no conformidades con trazabilidad total.
@@ -110,21 +123,21 @@ export function LoginView() {
 
           <ul className="login-features">
             <li>
-              <CheckCircle2 size={18} color="#008F39" aria-hidden="true" />
+              <CheckCircle2 size={18} color="#87A83D" aria-hidden="true" />
               <span>Acreditación y seguimiento riguroso del marco CACEI y Sistema de Gestión de Calidad ISO 9001.</span>
             </li>
             <li>
-              <CheckCircle2 size={18} color="#008F39" aria-hidden="true" />
+              <CheckCircle2 size={18} color="#87A83D" aria-hidden="true" />
               <span>Control de acceso basado en roles (RBAC) para Auditores, Docentes y Autoridades Académicas.</span>
             </li>
             <li>
-              <CheckCircle2 size={18} color="#008F39" aria-hidden="true" />
+              <CheckCircle2 size={18} color="#87A83D" aria-hidden="true" />
               <span>Generación instantánea de reportes ejecutivos en PDF y hojas de trabajo en Excel.</span>
             </li>
           </ul>
         </div>
 
-        <div style={{ fontSize: '0.82rem', color: '#CBD5E1', borderTop: '1px solid rgba(255,255,255,0.2)', paddingTop: '16px' }}>
+        <div style={{ fontSize: '0.82rem', color: '#A8BB9A', borderTop: '1px solid rgba(255,255,255,0.2)', paddingTop: '16px' }}>
           <span>© 2026 Universidad Tecnológica de San Juan del Río. Calidad y Excelencia Tecnológica.</span>
         </div>
       </section>

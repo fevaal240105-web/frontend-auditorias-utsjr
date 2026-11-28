@@ -1,45 +1,55 @@
 :root {
-  /* Paleta Institucional UTSJR (azul marino / verde) */
-  --utsjr-navy: #0A2E5C;        /* Contraste vs #FFF > 10:1 */
-  --utsjr-navy-dark: #071F3E;   /* Contraste vs #FFF > 13:1 */
-  --utsjr-navy-soft: #EDF2F9;   /* Fondo tintado accesible */
-  --utsjr-green: #008F39;       /* Verde institucional */
-  --utsjr-green-text: #005A24;  /* Contraste vs #FFF = 8.1:1 (>7:1) */
-  --utsjr-green-soft: #E8F7EE;  /* Fondo tintado verde accesible */
+  /* Identidad oficial RaNaLu Labs */
+  --brand-forest: #2A2E23;      /* Bosque Oscuro: sidebar y encabezados oscuros */
+  --brand-night: #1E2119;       /* Noche Profunda: panel izquierdo / footer */
+  --brand-cream: #E6E9D7;       /* Crema Orgánico: texto sobre oscuro y superficies */
+  --brand-sage: #A8BB9A;        /* Salvia: textos secundarios sobre oscuro */
+  --brand-lime: #87A83D;        /* Verde Lima RaNaLu: acento principal */
+  --brand-olive: #3F5219;       /* Oliva oscuro: texto verde sobre fondo claro (8.6:1) */
+  --brand-moss: #B5B86B;        /* Musgo: insignias y superficies secundarias */
+  --brand-ink: #181B14;         /* Texto sobre lima / superficies claras */
+
+  /* Compatibilidad con variables usadas por los componentes */
+  --utsjr-navy: var(--brand-forest);
+  --utsjr-navy-dark: var(--brand-night);
+  --utsjr-navy-soft: var(--brand-cream);
+  --utsjr-green: var(--brand-lime);
+  --utsjr-green-text: var(--brand-olive);
+  --utsjr-green-soft: #E9F0D6;
 
   /* Superficies y Texto Alto Contraste */
-  --bg-page: #F8FAFC;
+  --bg-page: #F7F8F3;
   --bg-card: #FFFFFF;
-  --bg-subtle: #F1F5F9;
-  --text-primary: #0F172A;
-  --text-secondary: #334155;
-  --text-muted: #475569;
-  --border-color: #CBD5E1;
-  --border-strong: #94A3B8;
+  --bg-subtle: var(--brand-cream);
+  --text-primary: var(--brand-ink);
+  --text-secondary: #333B2B;
+  --text-muted: #4A5545;
+  --border-color: #C7CEB8;
+  --border-strong: #8E9B7A;
 
   /* Estados Semánticos (Siempre acompañados de icono + texto) */
-  --status-success-bg: #E8F7EE;
-  --status-success-text: #005A24;
-  --status-success-border: #008F39;
+  --status-success-bg: #E9F0D6;
+  --status-success-text: #3F5219;
+  --status-success-border: #87A83D;
 
-  --status-warning-bg: #FEF3C7;
-  --status-warning-text: #92400E;    /* Contraste > 4.5:1 sobre #FEF3C7 */
-  --status-warning-border: #B45309;
+  --status-warning-bg: #F7F1D8;
+  --status-warning-text: #3F5219;
+  --status-warning-border: #B5B86B;
 
-  --status-danger-bg: #FEE2E2;
-  --status-danger-text: #7F1D1D;
-  --status-danger-border: #B91C1C;
+  --status-danger-bg: #F2E4DC;
+  --status-danger-text: #7A2E1E;
+  --status-danger-border: #A34A33;
 
-  --status-info-bg: #E0F2FE;
-  --status-info-text: #0C4A6E;
-  --status-info-border: #0369A1;
+  --status-info-bg: #E2EAE0;
+  --status-info-text: #2F4A2B;
+  --status-info-border: #A8BB9A;
 
   /* Foco y Sombras */
-  --focus-ring: #0A2E5C;
-  --focus-ring-light: #FACC15;
-  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
-  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
-  --shadow-lg: 0 12px 28px rgba(15, 23, 42, 0.14);
+  --focus-ring: var(--brand-night);
+  --focus-ring-light: var(--brand-lime);
+  --shadow-sm: 0 1px 2px rgba(30, 33, 25, 0.07);
+  --shadow-md: 0 4px 12px rgba(30, 33, 25, 0.10);
+  --shadow-lg: 0 12px 28px rgba(30, 33, 25, 0.16);
 
   --radius-sm: 6px;
   --radius-md: 10px;
@@ -64,7 +74,7 @@ body {
   padding: 0;
   background-color: var(--bg-page);
   color: var(--text-primary);
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
   font-size: 16px;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
@@ -80,6 +90,18 @@ body {
 h1, h2, h3, h4, p {
   margin-top: 0;
 }
+
+/* Tipografía RaNaLu Labs: Orbitron para marca, títulos y cifras;
+   Poppins heredada para el resto de la interfaz. Todas en rem. */
+.sidebar-brand-text h1,
+.page-title,
+.kpi-value,
+.login-hero h1,
+.brand-signature {
+  font-family: 'Orbitron', 'Poppins', sans-serif;
+  letter-spacing: 0.02em;
+}
+
 
 button,
 input,
@@ -97,7 +119,7 @@ video {
 
 /* WCAG 2.1/2.2 AA: Contorno de foco claramente visible (2.4.7 y 2.4.11) */
 :focus-visible {
-  outline: 3px solid #0A2E5C;
+  outline: 3px solid #1E2119;
   outline-offset: 2px;
 }
 

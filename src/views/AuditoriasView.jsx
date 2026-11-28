@@ -251,7 +251,7 @@ export function AuditoriasView() {
                         type="button"
                         className="btn btn-sm btn-secondary"
                         onClick={() => setAuditoriaDetalle(aud)}
-                        aria-label={`Ver criterios de la auditoría ${aud.codigo}`}
+                        aria-label={`Detalles: criterios de la auditoría ${aud.codigo}`}
                       >
                         <Eye size={15} aria-hidden="true" />
                         <span>Detalles</span>

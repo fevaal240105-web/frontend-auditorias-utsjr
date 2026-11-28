@@ -210,12 +210,12 @@
 }
 
 .btn-primary {
-  background-color: var(--utsjr-navy);
-  color: #FFFFFF;
+  background-color: var(--brand-lime);
+  color: var(--brand-ink); /* 6.39:1 sobre Verde Lima */
 }
 
 .btn-primary:hover:not(:disabled) {
-  background-color: var(--utsjr-navy-dark);
+  background-color: #9CBC4E;
 }
 
 .btn-success {
@@ -224,7 +224,7 @@
 }
 
 .btn-success:hover:not(:disabled) {
-  background-color: #00461B;
+  background-color: #2F3D12;
 }
 
 .btn-secondary {
@@ -239,18 +239,18 @@
 }
 
 .btn-danger {
-  background-color: #B91C1C;
+  background-color: #7A2E1E;
   color: #FFFFFF;
 }
 
 .btn-danger:hover:not(:disabled) {
-  background-color: #991B1B;
+  background-color: #7A2E1E;
 }
 
 .btn-outline-danger {
   background-color: #FFFFFF;
-  color: #991B1B;
-  border-color: #DC2626;
+  color: #7A2E1E;
+  border-color: #A34A33;
 }
 
 .btn-outline-danger:hover:not(:disabled) {
@@ -346,7 +346,7 @@
 }
 
 .required-mark {
-  color: #B91C1C;
+  color: #7A2E1E;
   font-weight: 800;
 }
 
@@ -372,8 +372,8 @@ textarea.form-control {
 }
 
 .form-control[aria-invalid='true'] {
-  border-color: #B91C1C;
-  background-color: #FEF2F2;
+  border-color: #7A2E1E;
+  background-color: #F2E4DC;
 }
 
 .form-control:disabled {
@@ -390,7 +390,7 @@ textarea.form-control {
 .form-error {
   font-size: 0.82rem;
   font-weight: 700;
-  color: #991B1B;
+  color: #7A2E1E;
   display: flex;
   align-items: center;
   gap: 6px;
@@ -567,8 +567,8 @@ textarea.form-control {
 }
 
 .dropzone.has-error {
-  background-color: #FEF2F2;
-  border-color: #B91C1C;
+  background-color: #F2E4DC;
+  border-color: #7A2E1E;
 }
 
 .dropzone-icon {
@@ -734,11 +734,11 @@ textarea.form-control {
 }
 
 .toast.danger {
-  border-left-color: #B91C1C;
+  border-left-color: #7A2E1E;
 }
 
 .toast.warning {
-  border-left-color: #B45309;
+  border-left-color: #7A2E1E;
 }
 
 .toast-content {
@@ -769,7 +769,7 @@ textarea.form-control {
 }
 
 .login-hero {
-  background: linear-gradient(155deg, var(--utsjr-navy-dark) 0%, var(--utsjr-navy) 65%, #10406E 100%);
+  background: linear-gradient(155deg, var(--utsjr-navy-dark) 0%, var(--utsjr-navy) 65%, #2A2E23 100%);
   color: #FFFFFF;
   padding: clamp(28px, 4vw, 48px);
   display: flex;
@@ -802,7 +802,7 @@ textarea.form-control {
 
 .login-hero p {
   font-size: 0.98rem;
-  color: #E2E8F0;
+  color: #E6E9D7;
   max-width: 54ch;
 }
 
@@ -820,7 +820,7 @@ textarea.form-control {
   align-items: center;
   gap: 12px;
   font-size: 0.92rem;
-  color: #F8FAFC;
+  color: #E6E9D7;
 }
 
 .login-form-panel {
@@ -924,6 +924,65 @@ textarea.form-control {
   }
 }
 
+/* Detalles orgánico-digitales RaNaLu Labs (delicados y no interactivos) */
+.welcome {
+  background: linear-gradient(135deg, var(--brand-night) 0%, var(--brand-forest) 100%);
+  color: var(--brand-cream);
+  border: none;
+  margin-bottom: 22px;
+}
+
+.welcome h2 {
+  color: #FFFFFF;
+  font-size: 1.3rem;
+}
+
+.welcome p {
+  color: var(--brand-cream);
+}
+
+.brand-signature {
+  color: var(--brand-lime);
+  font-size: 1rem;
+}
+
+.brand-motto {
+  display: block;
+  margin-top: 2px;
+  color: var(--brand-sage);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+
+.welcome,
+.login-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.welcome > *,
+.login-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.circuit-decor {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: min(52%, 360px);
+  height: 100%;
+  opacity: 0.16;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.sidebar-logo-img {
+  width: 44px;
+  height: 44px;
+  display: block;
+}
+
 /* Impresión limpia para reportes */
 @media print {
   .sidebar,
@@ -945,6 +1004,6 @@ textarea.form-control {
 
   .card {
     box-shadow: none !important;
-    border: 1px solid #94A3B8 !important;
+    border: 1px solid #8E9B7A !important;
   }
 }
