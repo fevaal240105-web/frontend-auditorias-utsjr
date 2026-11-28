@@ -12,7 +12,6 @@ import {
   HelpCircle,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
-import { RaNaLuLogo } from '../components/common/RaNaLuLogo';
 import { DEMO_USERS, ROLES } from '../data/mockData';
 
 export function LoginView() {
@@ -108,7 +107,13 @@ export function LoginView() {
 
         <div>
           <div className="login-hero-badge">
-            <RaNaLuLogo size={24} />
+            <img
+              className="login-logo-img brand-logo-img"
+              src="/logo-ranalu.jpg"
+              alt="Logotipo RaNaLu Labs"
+              width="28"
+              height="28"
+            />
             <span>SGAA UTSJR · RaNaLu Labs</span>
           </div>
 

@@ -925,6 +925,27 @@ textarea.form-control {
 }
 
 /* Detalles orgánico-digitales RaNaLu Labs (delicados y no interactivos) */
+.brand-logo-img {
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 2px solid #87A83D;
+  box-shadow: 0 0 0 3px rgba(135, 168, 61, 0.18), 0 4px 10px rgba(30, 33, 25, 0.28);
+  background: #2A2E23;
+  flex-shrink: 0;
+}
+
+.login-logo-img {
+  width: 28px;
+  height: 28px;
+}
+
+.sidebar-logo-img.brand-logo-img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+
 .welcome {
   background: linear-gradient(135deg, var(--brand-night) 0%, var(--brand-forest) 100%);
   color: var(--brand-cream);

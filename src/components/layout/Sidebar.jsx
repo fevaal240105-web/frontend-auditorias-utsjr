@@ -11,7 +11,6 @@ import {
   WifiOff,
 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
-import { RaNaLuLogo } from '../common/RaNaLuLogo';
 
 export function Sidebar({ isOpen, onClose }) {
   const { serverStatus, pingServer } = useApp();
@@ -51,7 +50,13 @@ export function Sidebar({ isOpen, onClose }) {
     >
       <div className="sidebar-brand">
         <div className="sidebar-logo">
-          <RaNaLuLogo className="sidebar-logo-img" size={44} />
+          <img
+            className="sidebar-logo-img brand-logo-img"
+            src="/logo-ranalu.jpg"
+            alt="Logotipo RaNaLu Labs"
+            width="44"
+            height="44"
+          />
         </div>
         <div className="sidebar-brand-text">
           <h1>SGAA UTSJR</h1>
