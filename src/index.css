@@ -1,0 +1,164 @@
+:root {
+  /* Paleta Institucional UTSJR (azul marino / verde) */
+  --utsjr-navy: #0A2E5C;        /* Contraste vs #FFF > 10:1 */
+  --utsjr-navy-dark: #071F3E;   /* Contraste vs #FFF > 13:1 */
+  --utsjr-navy-soft: #EDF2F9;   /* Fondo tintado accesible */
+  --utsjr-green: #008F39;       /* Verde institucional */
+  --utsjr-green-text: #005A24;  /* Contraste vs #FFF = 8.1:1 (>7:1) */
+  --utsjr-green-soft: #E8F7EE;  /* Fondo tintado verde accesible */
+
+  /* Superficies y Texto Alto Contraste */
+  --bg-page: #F8FAFC;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F1F5F9;
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --border-color: #CBD5E1;
+  --border-strong: #94A3B8;
+
+  /* Estados Semánticos (Siempre acompañados de icono + texto) */
+  --status-success-bg: #E8F7EE;
+  --status-success-text: #005A24;
+  --status-success-border: #008F39;
+
+  --status-warning-bg: #FEF3C7;
+  --status-warning-text: #92400E;    /* Contraste > 4.5:1 sobre #FEF3C7 */
+  --status-warning-border: #B45309;
+
+  --status-danger-bg: #FEE2E2;
+  --status-danger-text: #7F1D1D;
+  --status-danger-border: #B91C1C;
+
+  --status-info-bg: #E0F2FE;
+  --status-info-text: #0C4A6E;
+  --status-info-border: #0369A1;
+
+  /* Foco y Sombras */
+  --focus-ring: #0A2E5C;
+  --focus-ring-light: #FACC15;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 12px 28px rgba(15, 23, 42, 0.14);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --sidebar-width: 260px;
+  --header-min-height: 68px;
+
+  /* Breakpoints de referencia
+     Móvil: 360px–480px | Tableta: 768px–1024px | Escritorio: 1280px+ */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+#root {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, p {
+  margin-top: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+}
+
+/* WCAG 2.1/2.2 AA: Contorno de foco claramente visible (2.4.7 y 2.4.11) */
+:focus-visible {
+  outline: 3px solid #0A2E5C;
+  outline-offset: 2px;
+}
+
+/* Soporte para usuarios con sensibilidad vestibular
+   (WCAG 2.2 — 2.3.3 Animación por interacción / 2.2.2 Pausar, detener, ocultar) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Enlace de salto para lectores de pantalla y teclado */
+.skip-link {
+  position: absolute;
+  top: -120px;
+  left: 16px;
+  z-index: 9999;
+  background: var(--utsjr-navy);
+  color: #FFFFFF;
+  padding: 12px 18px;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: var(--shadow-lg);
+}
+
+.skip-link:focus {
+  top: 16px;
+  outline: 3px solid var(--focus-ring-light);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Scrollbars sutiles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-subtle);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

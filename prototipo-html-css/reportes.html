@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reportes Ejecutivos — SGAA UTSJR</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+  <input class="sr-only nav-toggle" type="checkbox" id="nav-toggle" aria-label="Abrir o cerrar menú de navegación" />
+
+  <div class="app">
+    <label class="backdrop" for="nav-toggle" aria-hidden="true"></label>
+    <aside class="sidebar" aria-label="Menú principal de auditorías">
+      <div class="brand">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A2E5C'/%3E%3Cpath d='M16 20h32v6H16zm0 10h24v6H16zm0 10h18v6H16z' fill='white'/%3E%3Ccircle cx='46' cy='43' r='9' fill='%23008F39'/%3E%3Cpath d='m42 43 3 3 5-6' stroke='white' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" alt="Logotipo institucional de la Universidad Tecnológica de San Juan del Río" />
+        <div><strong>SGAA UTSJR</strong><small>Auditorías Académicas</small></div>
+      </div>
+      <p class="nav-title">Módulos del Sistema</p>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="dashboard.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /></svg>Panel Principal</a></li>
+          <li><a href="auditorias.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4h6l2 3h3v13H4V7h3l2-3Z" /><path d="m9 14 2 2 4-4" /></svg>Auditorías</a></li>
+          <li><a href="evidencias.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 16V4m0 0L8 8m4-4 4 4M4 17v3h16v-3" /></svg>Gestor de Evidencias</a></li>
+          <li><a href="hallazgos.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg>Control de Hallazgos</a></li>
+          <li><a href="reportes.html" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4" /></svg>Reportes Ejecutivos</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer"><strong><span class="status-dot" aria-hidden="true"></span>Exportación lista</strong><p>Descarga PDF y Excel generados en cliente: sin servidores ni compilación.</p></div>
+    </aside>
+
+    <div class="content-wrap">
+      <header class="top-header">
+        <div class="header-left">
+          <label class="hamburger" for="nav-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:20px;height:20px"><path d="M4 7h16M4 12h16M4 17h16" /></svg>Menú</label>
+          <span class="header-title">Universidad Tecnológica de San Juan del Río<span class="header-sub">Sistema Institucional de Calidad (ISO 9001 / CACEI)</span></span>
+        </div>
+        <div class="header-right">
+          <input class="sr-only" type="radio" name="font-scale" id="font-small" />
+          <input class="sr-only" type="radio" name="font-scale" id="font-normal" checked />
+          <input class="sr-only" type="radio" name="font-scale" id="font-large" />
+          <div class="font-controls" role="group" aria-label="Control de tamaño de texto">
+            <label for="font-small" title="Reducir texto al 90%">A-</label>
+            <label for="font-normal" title="Tamaño normal 100%">A</label>
+            <label for="font-large" title="Aumentar texto al 115%">A+</label>
+          </div>
+          <div class="user-pill"><span class="avatar" aria-hidden="true">LM</span><span class="user-details"><span class="user-name">Dra. Laura P. Mendoza</span><span class="user-role">Administrador</span></span></div>
+          <a class="btn btn-sm btn-outline-danger" href="index.html" aria-label="Cerrar sesión actual">Cerrar Sesión</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content" tabindex="-1">
+        <nav class="breadcrumbs" aria-label="Migas de pan">
+          <ol><li><a href="dashboard.html">Inicio</a></li><li aria-current="page">Reportes Ejecutivos</li></ol>
+        </nav>
+
+        <header class="page-header">
+          <div>
+            <h1 class="page-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4" /></svg>Reportes Ejecutivos UTSJR</h1>
+            <p class="page-subtitle">Resumen consolidado de auditorías académicas y administrativas (ISO 9001 / CACEI).</p>
+          </div>
+          <div class="actions no-print">
+            <a class="btn btn-primary" download="UTSJR_Reporte_Ejecutivo.pdf" href="data:application/pdf;base64,JVBERi0xLjMKJbrfrOAKMyAwIG9iago8PC9UeXBlIC9QYWdlCi9QYXJlbnQgMSAwIFIKL1Jlc291cmNlcyAyIDAgUgovTWVkaWFCb3ggWzAgMCA1OTUuMjc5OTk5OTk5OTk5OTcyNyA4NDEuODg5OTk5OTk5OTk5OTg2NF0KL0NvbnRlbnRzIDQgMCBSCj4+CmVuZG9iago0IDAgb2JqCjw8Ci9MZW5ndGggNzA0Cj4+CnN0cmVhbQowLjU2NzAwMDAwMDAwMDAwMDEgdwowIEcKMC4wNCAwLjE4IDAuMzYgcmcKMC4gODQxLjg4OTk5OTk5OTk5OTk4NjQgNTk1LjI3NTU5MDU1MTE4MTE1MzQgLTc5LjM3MDA3ODc0MDE1NzQ4MTQgcmUKZgpCVAovRjEgMTYgVGYKMTguMzk5OTk5OTk5OTk5OTk4NiBUTAoxLiBnCjM5LjY4NTAzOTM3MDA3ODc0MDcgNzk2LjUzNTY2OTI5MTMzODUzNTkgVGQKKFVUU0pSIC0gUmVwb3J0ZSBFamVjdXRpdm8gZGUgQXVkaXRvcmlhKSBUagpFVApCVAovRjEgMTEgVGYKMTIuNjQ5OTk5OTk5OTk5OTk4NiBUTAowLjA1OSAwLjA5IDAuMTY1IHJnCjM5LjY4NTAzOTM3MDA3ODc0MDcgNzIyLjgzNDg4MTg4OTc2Mzc3ODQgVGQKKFByb3RvdGlwbyBIVE1ML0NTUyAtIEZvbGlvOiBVVFNKUi1DQUNFSS1USS0yMDI2KSBUagpFVApCVAovRjEgMTEgVGYKMTIuNjQ5OTk5OTk5OTk5OTk4NiBUTAowLjA1OSAwLjA5IDAuMTY1IHJnCjM5LjY4NTAzOTM3MDA3ODc0MDcgNjk0LjQ4ODQyNTE5Njg1MDM1NzcgVGQKKEN1bXBsaW1pZW50byBnbG9iYWw6IDgwJSkgVGoKRVQKQlQKL0YxIDExIFRmCjEyLjY0OTk5OTk5OTk5OTk5ODYgVEwKMC4wNTkgMC4wOSAwLjE2NSByZwozOS42ODUwMzkzNzAwNzg3NDA3IDY2Ni4xNDE5Njg1MDM5MzY5MzY5IFRkCihBdWRpdG9yaWFzIGFjdGl2YXM6IDMgfCBFdmlkZW5jaWFzOiA1IHwgSGFsbGF6Z29zIGFiaWVydG9zOiAzKSBUagpFVAplbmRzdHJlYW0KZW5kb2JqCjEgMCBvYmoKPDwvVHlwZSAvUGFnZXMKL0tpZHMgWzMgMCBSIF0KL0NvdW50IDEKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL1R5cGUgL0ZvbnQKL0Jhc2VGb250IC9IZWx2ZXRpY2EKL1N1YnR5cGUgL1R5cGUxCi9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nCi9GaXJzdENoYXIgMzIKL0xhc3RDaGFyIDI1NQo+PgplbmRvYmoKNiAwIG9iago8PAovVHlwZSAvRm9udAovQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkCi9TdWJ0eXBlIC9UeXBlMQovRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovRmlyc3RDaGFyIDMyCi9MYXN0Q2hhciAyNTUKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL1R5cGUgL0ZvbnQKL0Jhc2VGb250IC9IZWx2ZXRpY2EtT2JsaXF1ZQovU3VidHlwZSAvVHlwZTEKL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcKL0ZpcnN0Q2hhciAzMgovTGFzdENoYXIgMjU1Cj4+CmVuZG9iago4IDAgb2JqCjw8Ci9UeXBlIC9Gb250Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGRPYmxpcXVlCi9TdWJ0eXBlIC9UeXBlMQovRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovRmlyc3RDaGFyIDMyCi9MYXN0Q2hhciAyNTUKPj4KZW5kb2JqCjkgMCBvYmoKPDwKL1R5cGUgL0ZvbnQKL0Jhc2VGb250IC9Db3VyaWVyCi9TdWJ0eXBlIC9UeXBlMQovRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovRmlyc3RDaGFyIDMyCi9MYXN0Q2hhciAyNTUKPj4KZW5kb2JqCjEwIDAgb2JqCjw8Ci9UeXBlIC9Gb250Ci9CYXNlRm9udCAvQ291cmllci1Cb2xkCi9TdWJ0eXBlIC9UeXBlMQovRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovRmlyc3RDaGFyIDMyCi9MYXN0Q2hhciAyNTUKPj4KZW5kb2JqCjExIDAgb2JqCjw8Ci9UeXBlIC9Gb250Ci9CYXNlRm9udCAvQ291cmllci1PYmxpcXVlCi9TdWJ0eXBlIC9UeXBlMQovRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovRmlyc3RDaGFyIDMyCi9MYXN0Q2hhciAyNTUKPj4KZW5kb2JqCjEyIDAgb2JqCjw8Ci9UeXBlIC9Gb250Ci9CYXNlRm9udCAvQ291cmllci1Cb2xkT2JsaXF1ZQovU3VidHlwZSAvVHlwZTEKL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcKL0ZpcnN0Q2hhciAzMgovTGFzdENoYXIgMjU1Cj4+CmVuZG9iagoxMyAwIG9iago8PAovVHlwZSAvRm9udAovQmFzZUZvbnQgL1RpbWVzLVJvbWFuCi9TdWJ0eXBlIC9UeXBlMQovRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZwovRmlyc3RDaGFyIDMyCi9MYXN0Q2hhciAyNTUKPj4KZW5kb2JqCjE0IDAgb2JqCjw8Ci9UeXBlIC9Gb250Ci9CYXNlRm9udCAvVGltZXMtQm9sZAovU3VidHlwZSAvVHlwZTEKL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcKL0ZpcnN0Q2hhciAzMgovTGFzdENoYXIgMjU1Cj4+CmVuZG9iagoxNSAwIG9iago8PAovVHlwZSAvRm9udAovQmFzZUZvbnQgL1RpbWVzLUl0YWxpYwovU3VidHlwZSAvVHlwZTEKL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcKL0ZpcnN0Q2hhciAzMgovTGFzdENoYXIgMjU1Cj4+CmVuZG9iagoxNiAwIG9iago8PAovVHlwZSAvRm9udAovQmFzZUZvbnQgL1RpbWVzLUJvbGRJdGFsaWMKL1N1YnR5cGUgL1R5cGUxCi9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nCi9GaXJzdENoYXIgMzIKL0xhc3RDaGFyIDI1NQo+PgplbmRvYmoKMTcgMCBvYmoKPDwKL1R5cGUgL0ZvbnQKL0Jhc2VGb250IC9aYXBmRGluZ2JhdHMKL1N1YnR5cGUgL1R5cGUxCi9GaXJzdENoYXIgMzIKL0xhc3RDaGFyIDI1NQo+PgplbmRvYmoKMTggMCBvYmoKPDwKL1R5cGUgL0ZvbnQKL0Jhc2VGb250IC9TeW1ib2wKL1N1YnR5cGUgL1R5cGUxCi9GaXJzdENoYXIgMzIKL0xhc3RDaGFyIDI1NQo+PgplbmRvYmoKMiAwIG9iago8PAovUHJvY1NldCBbL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSV0KL0ZvbnQgPDwKL0YxIDUgMCBSCi9GMiA2IDAgUgovRjMgNyAwIFIKL0Y0IDggMCBSCi9GNSA5IDAgUgovRjYgMTAgMCBSCi9GNyAxMSAwIFIKL0Y4IDEyIDAgUgovRjkgMTMgMCBSCi9GMTAgMTQgMCBSCi9GMTEgMTUgMCBSCi9GMTIgMTYgMCBSCi9GMTMgMTcgMCBSCi9GMTQgMTggMCBSCj4+Ci9YT2JqZWN0IDw8Cj4+Cj4+CmVuZG9iagoxOSAwIG9iago8PAovUHJvZHVjZXIgKGpzUERGIDIuNS4yKQovQ3JlYXRpb25EYXRlIChEOjIwMjYxMTI3MTQzOTMwLTA2JzAwJykKPj4KZW5kb2JqCjIwIDAgb2JqCjw8Ci9UeXBlIC9DYXRhbG9nCi9QYWdlcyAxIDAgUgovT3BlbkFjdGlvbiBbMyAwIFIgL0ZpdEggbnVsbF0KL1BhZ2VMYXlvdXQgL09uZUNvbHVtbgo+PgplbmRvYmoKeHJlZgowIDIxCjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDkwNyAwMDAwMCBuIAowMDAwMDAyNzI0IDAwMDAwIG4gCjAwMDAwMDAwMTUgMDAwMDAgbiAKMDAwMDAwMDE1MiAwMDAwMCBuIAowMDAwMDAwOTY0IDAwMDAwIG4gCjAwMDAwMDEwODkgMDAwMDAgbiAKMDAwMDAwMTIxOSAwMDAwMCBuIAowMDAwMDAxMzUyIDAwMDAwIG4gCjAwMDAwMDE0ODkgMDAwMDAgbiAKMDAwMDAwMTYxMiAwMDAwMCBuIAowMDAwMDAxNzQxIDAwMDAwIG4gCjAwMDAwMDE4NzMgMDAwMDAgbiAKMDAwMDAwMjAwOSAwMDAwMCBuIAowMDAwMDAyMTM3IDAwMDAwIG4gCjAwMDAwMDIyNjQgMDAwMDAgbiAKMDAwMDAwMjM5MyAwMDAwMCBuIAowMDAwMDAyNTI2IDAwMDAwIG4gCjAwMDAwMDI2MjggMDAwMDAgbiAKMDAwMDAwMjk3MiAwMDAwMCBuIAowMDAwMDAzMDU4IDAwMDAwIG4gCnRyYWlsZXIKPDwKL1NpemUgMjEKL1Jvb3QgMjAgMCBSCi9JbmZvIDE5IDAgUgovSUQgWyA8N0ExMENCNDAxNDMwRDQwOEE3MDVBNkQ0NjRCNDI3MUI+IDw3QTEwQ0I0MDE0MzBENDA4QTcwNUE2RDQ2NEI0MjcxQj4gXQo+PgpzdGFydHhyZWYKMzE2MgolJUVPRg==" aria-label="Descargar reporte ejecutivo en PDF">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:16px;height:16px"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16" /></svg>Descargar Reporte en PDF
+            </a>
+            <a class="btn btn-success" download="UTSJR_Auditorias.xls" href="data:application/vnd.ms-excel;base64,Rm9saW8JUHJvZ3JhbWEJTm9ybWEJRXN0YXR1cwlBdmFuY2UKVVRTSlItQ0FDRUktVEktMjAyNglUSQlDQUNFSQlFbiBQcm9jZXNvCTc0JQpVVFNKUi1JU08tTUVDLTIwMjYJTWVjYXRyb25pY2EJSVNPIDkwMDEJRW4gUmV2aXNpb24JODYlClVUU0pSLUlTTy1BRE0tMjAyNglBZG1pbmlzdHJhY2lvbglJU08gOTAwMQlFbiBQcm9jZXNvCTYyJQ==" aria-label="Exportar hoja de cálculo de auditorías a Excel">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:16px;height:16px"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4" /></svg>Exportar Hoja a Excel
+            </a>
+            <button class="btn btn-secondary no-print" type="button" onclick="window.print()" aria-label="Imprimir reporte ejecutivo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:16px;height:16px"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M6 15h12v6H6z" /></svg>Imprimir
+            </button>
+          </div>
+        </header>
+
+        <section class="card" aria-labelledby="selector-title">
+          <h2 class="card-title" id="selector-title" style="margin-bottom:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" /></svg>Selecciona la Auditoría para la Vista Previa</h2>
+          <div class="form-group">
+            <label class="form-label" for="reporte-auditoria">Auditoría Consolidada</label>
+            <select id="reporte-auditoria">
+              <option>UTSJR-CACEI-TI-2026 — CACEI Ingeniería en TI</option>
+              <option>UTSJR-ISO-MEC-2026 — ISO 9001 Mecatrónica</option>
+              <option>UTSJR-ISO-ADM-2026 — ISO 9001 Administración</option>
+              <option>UTSJR-CACEI-PI-2026 — CACEI Procesos Industriales</option>
+            </select>
+          </div>
+        </section>
+
+        <article class="card" aria-labelledby="preview-title" style="margin-top:20px">
+          <div class="card-header" style="border-bottom:2px solid var(--navy)">
+            <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+              <span class="kpi-icon" aria-hidden="true" style="width:54px;height:54px;border-radius:12px;background:var(--navy);color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:32px;height:32px"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6" /></svg></span>
+              <div><span style="color:var(--green-text);font-size:0.78rem;font-weight:800;letter-spacing:0.08em">UNIVERSIDAD TECNOLÓGICA DE SAN JUAN DEL RÍO</span><h1 id="preview-title" style="font-size:1.25rem;color:var(--navy);margin:2px 0">Auditoría de Acreditación CACEI — Ingeniería en TI</h1><span style="font-size:0.85rem;color:var(--text-secondary)">Folio: <strong>UTSJR-CACEI-TI-2026</strong> · Norma: <strong>CACEI</strong></span></div>
+            </div>
+            <span class="badge warning" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>En Proceso</span>
+          </div>
+
+          <div class="kpi-grid" style="margin-bottom:20px">
+            <div class="list-item"><div><span class="help">Avance de cumplimiento</span><strong style="display:block;font-size:1.7rem;color:var(--navy)">74%</strong><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="74" aria-label="Cumplimiento del 74%"><div class="progress-track"><span class="progress-fill" style="width:74%"></span></div><span class="progress-value">74%</span></div></div></div>
+            <div class="list-item" style="background:var(--green-soft);border-color:var(--green)"><div><span style="color:var(--green-text);font-size:0.82rem;font-weight:700">Evidencias registradas</span><strong style="display:block;font-size:1.7rem;color:var(--green-text)">5</strong><span class="help">Documentos vinculados al expediente</span></div></div>
+            <div class="list-item" style="background:var(--danger-bg);border-color:var(--danger-border)"><div><span style="color:var(--danger-text);font-size:0.82rem;font-weight:700">Hallazgos y no conformidades</span><strong style="display:block;font-size:1.7rem;color:var(--danger-text)">3</strong><span class="help">Requieren seguimiento</span></div></div>
+          </div>
+
+          <h2 style="font-size:1.08rem;color:var(--navy)">Detalle de Criterios Auditados</h2>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Detalle de criterios auditados">
+            <table>
+              <thead><tr><th scope="col">Código</th><th scope="col">Requisito / Criterio</th><th scope="col">Responsable</th><th scope="col">Fecha Límite</th><th scope="col">Dictamen</th></tr></thead>
+              <tbody>
+                <tr><td>3.1</td><td>Perfil de Egreso y Atributos (CACEI)</td><td>Ing. Sofía Ramírez</td><td>20 nov 2026</td><td><span class="badge success" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="m8 12 3 3 5-6" /></svg></span>Cumple</span></td></tr>
+                <tr><td>3.2</td><td>Plan de Estudios (CACEI)</td><td>Ing. Sofía Ramírez</td><td>22 nov 2026</td><td><span class="badge warning" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>Pendiente</span></td></tr>
+                <tr><td>4.1</td><td>Planta Académica y Certificaciones (CACEI)</td><td>Mtro. Jorge Pérez</td><td>25 nov 2026</td><td><span class="badge info" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6z" /></svg></span>En Revisión</span></td></tr>
+                <tr><td>5.3</td><td>Laboratorios de Redes y Cómputo (CACEI)</td><td>Ing. Sofía Ramírez</td><td>28 nov 2026</td><td><span class="badge danger" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg></span>No Conformidad</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin:14px 0 0"><a href="dashboard.html" aria-label="Volver al panel principal">← Volver al Panel Principal</a></p>
+        </article>
+      </main>
+    </div>
+  </div>
+
+  <div class="sr-only" role="status" aria-live="polite">Vista previa del reporte ejecutivo cargada. Los botones descargan archivos localmente.</div>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Módulo de Auditorías — SGAA UTSJR</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+  <input class="sr-only nav-toggle" type="checkbox" id="nav-toggle" aria-label="Abrir o cerrar menú de navegación" />
+
+  <div class="app">
+    <label class="backdrop" for="nav-toggle" aria-hidden="true"></label>
+
+    <aside class="sidebar" aria-label="Menú principal de auditorías">
+      <div class="brand">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A2E5C'/%3E%3Cpath d='M16 20h32v6H16zm0 10h24v6H16zm0 10h18v6H16z' fill='white'/%3E%3Ccircle cx='46' cy='43' r='9' fill='%23008F39'/%3E%3Cpath d='m42 43 3 3 5-6' stroke='white' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" alt="Logotipo institucional de la Universidad Tecnológica de San Juan del Río" />
+        <div><strong>SGAA UTSJR</strong><small>Auditorías Académicas</small></div>
+      </div>
+      <p class="nav-title">Módulos del Sistema</p>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="dashboard.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /></svg>Panel Principal</a></li>
+          <li><a href="auditorias.html" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4h6l2 3h3v13H4V7h3l2-3Z" /><path d="m9 14 2 2 4-4" /></svg>Auditorías</a></li>
+          <li><a href="evidencias.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 16V4m0 0L8 8m4-4 4 4M4 17v3h16v-3" /></svg>Gestor de Evidencias</a></li>
+          <li><a href="hallazgos.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg>Control de Hallazgos</a></li>
+          <li><a href="reportes.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4" /></svg>Reportes Ejecutivos</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer"><strong><span class="status-dot" aria-hidden="true"></span>Guía de Estilo UTSJR</strong><p>Azul marino #0A2E5C · Verde #008F39 · Contraste AA verificado.</p></div>
+    </aside>
+
+    <div class="content-wrap">
+      <header class="top-header">
+        <div class="header-left">
+          <label class="hamburger" for="nav-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:20px;height:20px"><path d="M4 7h16M4 12h16M4 17h16" /></svg>Menú</label>
+          <span class="header-title">Universidad Tecnológica de San Juan del Río<span class="header-sub">Sistema Institucional de Calidad (ISO 9001 / CACEI)</span></span>
+        </div>
+        <div class="header-right">
+          <input class="sr-only" type="radio" name="font-scale" id="font-small" />
+          <input class="sr-only" type="radio" name="font-scale" id="font-normal" checked />
+          <input class="sr-only" type="radio" name="font-scale" id="font-large" />
+          <div class="font-controls" role="group" aria-label="Control de tamaño de texto">
+            <label for="font-small" title="Reducir texto al 90%">A-</label>
+            <label for="font-normal" title="Tamaño normal 100%">A</label>
+            <label for="font-large" title="Aumentar texto al 115%">A+</label>
+          </div>
+          <div class="user-pill"><span class="avatar" aria-hidden="true">LM</span><span class="user-details"><span class="user-name">Dra. Laura P. Mendoza</span><span class="user-role">Administrador</span></span></div>
+          <a class="btn btn-sm btn-outline-danger" href="index.html" aria-label="Cerrar sesión actual">Cerrar Sesión</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content" tabindex="-1">
+        <nav class="breadcrumbs" aria-label="Migas de pan">
+          <ol><li><a href="dashboard.html">Inicio</a></li><li aria-current="page">Módulo de Auditorías</li></ol>
+        </nav>
+
+        <header class="page-header">
+          <div>
+            <h1 class="page-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4h6l2 3h3v13H4V7h3l2-3Z" /><path d="m9 14 2 2 4-4" /></svg>Módulo de Auditorías Académicas y Administrativas</h1>
+            <p class="page-subtitle">Consulta por programa educativo, norma y estatus. Folios institucionales del ciclo 2026.</p>
+          </div>
+        </header>
+
+        <!-- Buscador y filtros -->
+        <section class="filters" aria-label="Filtros de búsqueda de auditorías">
+          <div class="form-group">
+            <label class="form-label" for="buscar">Buscar Auditoría</label>
+            <input id="buscar" type="search" placeholder="Código, título o auditor líder..." />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="filtro-programa">Programa Educativo</label>
+            <select id="filtro-programa">
+              <option>Todos los Programas</option>
+              <option>TI (Tecnologías de la Información)</option>
+              <option>Mecatrónica</option>
+              <option>Administración</option>
+              <option>Procesos Industriales</option>
+              <option>Energías Renovables</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="filtro-norma">Norma</label>
+            <select id="filtro-norma"><option>Todas las Normas</option><option>CACEI</option><option>ISO 9001:2015</option></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="filtro-estatus">Estatus</label>
+            <select id="filtro-estatus"><option>Todos los Estatus</option><option>En Proceso</option><option>En Revisión</option><option>Programada</option><option>Cerrada</option></select>
+          </div>
+          <a class="btn btn-secondary" href="auditorias.html" aria-label="Limpiar filtros de búsqueda">Limpiar</a>
+        </section>
+
+        <section class="card" aria-label="Listado maestro de auditorías">
+          <div class="card-header"><h2 class="card-title">Tabla Maestra de Auditorías</h2><span>4 registros institucionales</span></div>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Tabla de auditorías. Desplázate horizontalmente en pantallas pequeñas.">
+            <table>
+              <thead><tr><th scope="col">Folio / Código</th><th scope="col">Auditoría y Programa</th><th scope="col">Norma</th><th scope="col">Auditor Líder</th><th scope="col">Cierre</th><th scope="col">Avance</th><th scope="col">Estatus</th><th scope="col">Acciones</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><strong>UTSJR-CACEI-TI-2026</strong></td>
+                  <td>Auditoría de Acreditación CACEI — Ingeniería en TI<small>TI (Tecnologías de la Información)</small></td>
+                  <td>CACEI</td><td>Mtro. Carlos A. Hernández Vega</td><td>10 dic 2026</td>
+                  <td><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="74" aria-label="Avance UTSJR-CACEI-TI-2026 del 74%"><div class="progress-track"><span class="progress-fill" style="width:74%"></span></div><span class="progress-value">74%</span></div></td>
+                  <td><span class="badge warning" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>En Proceso</span></td>
+                  <td><div class="row-actions"><a class="btn btn-sm btn-secondary" href="reportes.html" aria-label="Ver detalles de UTSJR-CACEI-TI-2026">Detalles</a><a class="btn btn-sm btn-outline-danger" href="hallazgos.html" aria-label="Cerrar auditoría UTSJR-CACEI-TI-2026">Cerrar</a></div></td>
+                </tr>
+                <tr>
+                  <td><strong>UTSJR-ISO-MEC-2026</strong></td>
+                  <td>Auditoría Interna ISO 9001:2015 — Mecatrónica<small>Mecatrónica</small></td>
+                  <td>ISO 9001:2015</td><td>Mtro. Carlos A. Hernández Vega</td><td>30 nov 2026</td>
+                  <td><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="86" aria-label="Avance UTSJR-ISO-MEC-2026 del 86%"><div class="progress-track"><span class="progress-fill" style="width:86%"></span></div><span class="progress-value">86%</span></div></td>
+                  <td><span class="badge info" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6z" /></svg></span>En Revisión</span></td>
+                  <td><div class="row-actions"><a class="btn btn-sm btn-secondary" href="reportes.html" aria-label="Ver detalles de UTSJR-ISO-MEC-2026">Detalles</a><a class="btn btn-sm btn-outline-danger" href="hallazgos.html" aria-label="Cerrar auditoría UTSJR-ISO-MEC-2026">Cerrar</a></div></td>
+                </tr>
+                <tr>
+                  <td><strong>UTSJR-ISO-ADM-2026</strong></td>
+                  <td>Auditoría de Procesos Administrativos y Estadías<small>Administración</small></td>
+                  <td>ISO 9001:2015</td><td>Dra. Laura P. Mendoza Ríos</td><td>18 dic 2026</td>
+                  <td><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="62" aria-label="Avance UTSJR-ISO-ADM-2026 del 62%"><div class="progress-track"><span class="progress-fill" style="width:62%"></span></div><span class="progress-value">62%</span></div></td>
+                  <td><span class="badge warning" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>En Proceso</span></td>
+                  <td><div class="row-actions"><a class="btn btn-sm btn-secondary" href="reportes.html" aria-label="Ver detalles de UTSJR-ISO-ADM-2026">Detalles</a><a class="btn btn-sm btn-outline-danger" href="hallazgos.html" aria-label="Cerrar auditoría UTSJR-ISO-ADM-2026">Cerrar</a></div></td>
+                </tr>
+                <tr>
+                  <td><strong>UTSJR-CACEI-PI-2026</strong></td>
+                  <td>Revisión de Seguimiento CACEI — Procesos Industriales<small>Procesos Industriales</small></td>
+                  <td>CACEI</td><td>Mtro. Carlos A. Hernández Vega</td><td>05 oct 2026</td>
+                  <td><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="96" aria-label="Avance UTSJR-CACEI-PI-2026 del 96%"><div class="progress-track"><span class="progress-fill" style="width:96%"></span></div><span class="progress-value">96%</span></div></td>
+                  <td><span class="badge success" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="m8 12 3 3 5-6" /></svg></span>Cerrada</span></td>
+                  <td><div class="row-actions"><a class="btn btn-sm btn-secondary" href="reportes.html" aria-label="Ver detalles de UTSJR-CACEI-PI-2026">Detalles</a></div></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin:12px 0 0"><a href="reportes.html" aria-label="Ir a reportes ejecutivos">Ver resumen consolidado de todas las auditorías →</a></p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="sr-only" role="status" aria-live="polite">Listado de auditorías cargado.</div>
+</body>
+</html>

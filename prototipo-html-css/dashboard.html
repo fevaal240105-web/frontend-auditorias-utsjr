@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel Principal — SGAA UTSJR</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+  <input class="sr-only nav-toggle" type="checkbox" id="nav-toggle" aria-label="Abrir o cerrar menú de navegación" />
+
+  <div class="app">
+    <label class="backdrop" for="nav-toggle" aria-hidden="true"></label>
+
+    <!-- Barra lateral fija en escritorio, drawer deslizable en móvil/tableta -->
+    <aside class="sidebar" aria-label="Menú principal de auditorías">
+      <div class="brand">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A2E5C'/%3E%3Cpath d='M16 20h32v6H16zm0 10h24v6H16zm0 10h18v6H16z' fill='white'/%3E%3Ccircle cx='46' cy='43' r='9' fill='%23008F39'/%3E%3Cpath d='m42 43 3 3 5-6' stroke='white' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" alt="Logotipo institucional de la Universidad Tecnológica de San Juan del Río" />
+        <div><strong>SGAA UTSJR</strong><small>Auditorías Académicas</small></div>
+      </div>
+
+      <p class="nav-title">Módulos del Sistema</p>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="dashboard.html" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /></svg>Panel Principal</a></li>
+          <li><a href="auditorias.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4h6l2 3h3v13H4V7h3l2-3Z" /><path d="m9 14 2 2 4-4" /></svg>Auditorías</a></li>
+          <li><a href="evidencias.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 16V4m0 0L8 8m4-4 4 4M4 17v3h16v-3" /></svg>Gestor de Evidencias</a></li>
+          <li><a href="hallazgos.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg>Control de Hallazgos</a></li>
+          <li><a href="reportes.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4" /></svg>Reportes Ejecutivos</a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <strong><span class="status-dot" aria-hidden="true"></span>Guía de Estilo UTSJR</strong>
+        <p>Azul marino #0A2E5C · Verde #008F39 · Contraste AA verificado. Prototipo HTML5 + CSS3 puro.</p>
+      </div>
+    </aside>
+
+    <div class="content-wrap">
+      <header class="top-header">
+        <div class="header-left">
+          <label class="hamburger" for="nav-toggle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:20px;height:20px"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+            Menú
+          </label>
+          <span class="header-title">Universidad Tecnológica de San Juan del Río<span class="header-sub">Sistema Institucional de Calidad (ISO 9001 / CACEI)</span></span>
+        </div>
+
+        <div class="header-right">
+          <input class="sr-only" type="radio" name="font-scale" id="font-small" />
+          <input class="sr-only" type="radio" name="font-scale" id="font-normal" checked />
+          <input class="sr-only" type="radio" name="font-scale" id="font-large" />
+          <div class="font-controls" role="group" aria-label="Control de tamaño de texto">
+            <label for="font-small" title="Reducir texto al 90%">A-</label>
+            <label for="font-normal" title="Tamaño normal 100%">A</label>
+            <label for="font-large" title="Aumentar texto al 115%">A+</label>
+          </div>
+          <div class="user-pill" title="Coordinación de Gestión de la Calidad">
+            <span class="avatar" aria-hidden="true">LM</span>
+            <span class="user-details"><span class="user-name">Dra. Laura P. Mendoza</span><span class="user-role">Administrador</span></span>
+          </div>
+          <a class="btn btn-sm btn-outline-danger" href="index.html" aria-label="Cerrar sesión actual">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:16px;height:16px"><path d="M10 17l5-5-5-5M15 12H3M21 19V5" /></svg>
+            Cerrar Sesión
+          </a>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content" tabindex="-1">
+        <nav class="breadcrumbs" aria-label="Migas de pan">
+          <ol>
+            <li><a href="dashboard.html">Inicio</a></li>
+            <li aria-current="page">Panel Principal</li>
+          </ol>
+        </nav>
+
+        <header class="page-header">
+          <div>
+            <h1 class="page-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 11l2 2 4-4M4 5h16v15H4z" /></svg>Tablero de Control de Auditorías</h1>
+            <p class="page-subtitle">Monitoreo del cumplimiento normativo ISO 9001:2015 y CACEI en la UTSJR.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-secondary" href="evidencias.html" aria-label="Subir una nueva evidencia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:16px;height:16px"><path d="M12 16V4m0 0L8 8m4-4 4 4M4 17v3h16v-3" /></svg>Subir Evidencia</a>
+            <a class="btn btn-primary" href="reportes.html" aria-label="Generar reporte ejecutivo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:16px;height:16px"><path d="M6 3h9l4 4v14H6zM14 3v5h5" /></svg>Generar Reporte</a>
+          </div>
+        </header>
+
+        <section class="card welcome" aria-label="Bienvenida institucional">
+          <span class="eyebrow">Sesión activa de Administrador</span>
+          <h2>Bienvenido(a), Dra. Laura Patricia Mendoza Ríos</h2>
+          <p>Coordinación de Gestión de la Calidad · Ciclo de acreditación 2026 activo.</p>
+        </section>
+
+        <!-- KPIs: 4 columnas escritorio / 2 tabletas / 1 móvil -->
+        <section class="kpi-grid" aria-label="Indicadores clave de desempeño">
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Auditorías Activas</span><span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l2 2 4-4M4 5h16v15H4z" /></svg></span></div>
+            <p class="kpi-value">3</p><span class="kpi-meta">De 4 auditorías registradas</span>
+          </article>
+          <article class="kpi green">
+            <div class="kpi-top"><span class="kpi-label">Evidencias Entregadas</span><span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6zM14 3v5h5" /></svg></span></div>
+            <p class="kpi-value">5</p><span class="kpi-meta">PDF, Word y Excel recibidos</span>
+          </article>
+          <article class="kpi warning">
+            <div class="kpi-top"><span class="kpi-label">Hallazgos Abiertos</span><span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg></span></div>
+            <p class="kpi-value">3</p><span class="kpi-meta">Requieren acción correctiva</span>
+          </article>
+          <article class="kpi green">
+            <div class="kpi-top"><span class="kpi-label">% Cumplimiento Global</span><span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="m8 12 3 3 5-6" /></svg></span></div>
+            <p class="kpi-value">80%</p>
+            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80" aria-label="Cumplimiento global del 80%"><div class="progress-track"><span class="progress-fill" style="width:80%"></span></div><span class="progress-value">80%</span></div>
+          </article>
+        </section>
+
+        <div class="grid-2">
+          <section class="card" aria-labelledby="pendientes-title">
+            <div class="card-header">
+              <h2 class="card-title" id="pendientes-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>Criterios Pendientes de Atención</h2>
+              <a class="btn btn-sm btn-secondary" href="evidencias.html" aria-label="Ver gestor de evidencias">Ver Gestor</a>
+            </div>
+
+            <div class="list-item">
+              <div><strong>3.2 Plan de Estudios (CACEI)</strong><span class="badge warning" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>Pendiente</span><small>TI · Vence 22 nov 2026</small></div>
+              <a class="btn btn-sm btn-primary" href="evidencias.html" aria-label="Atender el criterio 3.2 Plan de Estudios">Atender en 1 clic</a>
+            </div>
+            <div class="list-item">
+              <div><strong>4.1 Planta Académica (CACEI)</strong><span class="badge info" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6z" /></svg></span>En Revisión</span><small>TI · Vence 25 nov 2026</small></div>
+              <a class="btn btn-sm btn-primary" href="evidencias.html" aria-label="Atender el criterio 4.1 Planta Académica">Atender en 1 clic</a>
+            </div>
+            <div class="list-item">
+              <div><strong>5.3 Laboratorios de Redes (CACEI)</strong><span class="badge danger" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg></span>No Conformidad</span><small>TI · Vence 28 nov 2026</small></div>
+              <a class="btn btn-sm btn-primary" href="hallazgos.html" aria-label="Atender el criterio 5.3 Laboratorios de Redes">Atender en 1 clic</a>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="avance-title">
+            <div class="card-header">
+              <h2 class="card-title" id="avance-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2" /></svg>Avance por Auditoría</h2>
+              <a class="btn btn-sm btn-secondary" href="auditorias.html" aria-label="Ver todas las auditorías">Ver Todas</a>
+            </div>
+            <div class="list-item" style="display:block">
+              <strong>Auditoría CACEI 2026 — Ingeniería en TI</strong><span class="badge warning" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>En Proceso</span>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="74" aria-label="Avance de la auditoría CACEI TI del 74%"><div class="progress-track"><span class="progress-fill" style="width:74%"></span></div><span class="progress-value">74%</span></div>
+            </div>
+            <div class="list-item" style="display:block">
+              <strong>Auditoría ISO 9001 — Mecatrónica</strong><span class="badge info" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6z" /></svg></span>En Revisión</span>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="86" aria-label="Avance de la auditoría ISO Mecatrónica del 86%"><div class="progress-track"><span class="progress-fill" style="width:86%"></span></div><span class="progress-value">86%</span></div>
+            </div>
+            <div class="list-item" style="display:block">
+              <strong>Auditoría ISO 9001 — Administración</strong><span class="badge warning" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>En Proceso</span>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="62" aria-label="Avance de la auditoría ISO Administración del 62%"><div class="progress-track"><span class="progress-fill" style="width:62%"></span></div><span class="progress-value">62%</span></div>
+            </div>
+            <div class="list-item" style="display:block">
+              <strong>Revisión CACEI — Procesos Industriales</strong><span class="badge success" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="m8 12 3 3 5-6" /></svg></span>Cerrada</span>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="96" aria-label="Avance de la revisión CACEI Procesos Industriales del 96%"><div class="progress-track"><span class="progress-fill" style="width:96%"></span></div><span class="progress-value">96%</span></div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="sr-only" role="status" aria-live="polite">Panel Principal cargado. Use el enlace de salto para acceder al contenido.</div>
+</body>
+</html>

@@ -1,0 +1,489 @@
+/* ============================================================
+   Layout Principal SGAA UTSJR — Mobile-First Responsivo
+   Breakpoints: >=1280px escritorio | 1024 tablet grande |
+   <1024px drawer móvil/tableta | <=640px móvil compacto
+   ============================================================ */
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  max-width: 100vw;
+  background-color: var(--bg-page);
+}
+
+/* ---------- Sidebar Izquierda (fija 260px en escritorio) ---------- */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: var(--sidebar-width);
+  background-color: var(--utsjr-navy);
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  z-index: 40;
+  border-right: 1px solid var(--utsjr-navy-dark);
+  transform: translateX(0);
+  transition: transform 0.25s ease;
+  overflow-y: auto;
+}
+
+.sidebar :focus-visible {
+  outline: 3px solid var(--focus-ring-light);
+  outline-offset: 2px;
+}
+
+.sidebar-brand {
+  padding: 18px 18px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sidebar-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: var(--utsjr-navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid var(--utsjr-green);
+}
+
+.sidebar-brand-text h1 {
+  font-size: 0.98rem;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: 0.02em;
+  color: #FFFFFF;
+  line-height: 1.2;
+}
+
+.sidebar-brand-text span {
+  display: block;
+  font-size: 0.73rem;
+  color: #E2E8F0;
+  margin-top: 2px;
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: 16px 12px;
+  overflow-y: auto;
+}
+
+.sidebar-section-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #CBD5E1;
+  padding: 0 12px 8px;
+  margin: 0;
+}
+
+.sidebar-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  color: #F1F5F9;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.94rem;
+  border-left: 4px solid transparent;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  min-height: 44px;
+}
+
+.sidebar-link:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+}
+
+.sidebar-link.active {
+  background-color: #FFFFFF;
+  color: var(--utsjr-navy);
+  font-weight: 700;
+  border-left-color: var(--utsjr-green);
+}
+
+.sidebar-footer {
+  padding: 14px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: var(--utsjr-navy-dark);
+  font-size: 0.8rem;
+}
+
+.api-status-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.api-status-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.api-status-meta {
+  font-size: 0.72rem;
+  color: #CBD5E1;
+  line-height: 1.35;
+}
+
+.btn-sidebar-refresh {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 44px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-sidebar-refresh:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Overlay oscuro semitransparente del drawer */
+.sidebar-backdrop {
+  display: none;
+}
+
+/* ---------- Área derecha fluida (flex: 1; min-width: 0) ---------- */
+.app-main-wrapper {
+  flex: 1;
+  min-width: 0;
+  margin-left: var(--sidebar-width);
+  display: flex;
+  flex-direction: column;
+  max-width: calc(100vw - var(--sidebar-width));
+}
+
+/* ---------- Barra Superior (Header) ---------- */
+.top-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  min-height: var(--header-min-height);
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  padding: 8px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap; /* Envuelve título / rol / usuario / salir sin encimarlos */
+  gap: 10px 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.header-institution-tag {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.header-institution-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--utsjr-navy);
+  overflow-wrap: anywhere;
+}
+
+.header-institution-sub {
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-width: 0;
+}
+
+.user-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  min-width: 0;
+  max-width: 100%;
+}
+
+.user-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--utsjr-navy);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.82rem;
+  flex-shrink: 0;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+  min-width: 0;
+}
+
+.user-name {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.user-role {
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: var(--utsjr-green-text);
+}
+
+/* Selector de rol en header: control cómodo táctil */
+#header-role-switch {
+  min-height: 44px;
+  max-width: 100%;
+}
+
+/* ---------- Barra de accesibilidad (tamaño de texto) ---------- */
+.a11y-text-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 4px;
+}
+
+.a11y-text-btn {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 6px 10px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--utsjr-navy);
+  font-weight: 800;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.a11y-text-btn:hover {
+  background: #FFFFFF;
+  border-color: var(--utsjr-navy);
+}
+
+.a11y-text-btn.active,
+.a11y-text-btn[aria-pressed='true'] {
+  background: var(--utsjr-navy);
+  color: #FFFFFF;
+  border-color: var(--utsjr-navy-dark);
+}
+
+.sidebar-logo-img {
+  display: block;
+  border-radius: 8px;
+}
+
+/* ---------- Main & Breadcrumbs ---------- */
+.main-content {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 22px 24px 40px;
+  overflow-x: hidden;
+}
+
+.breadcrumbs {
+  margin-bottom: 16px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.breadcrumbs ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.breadcrumbs li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.breadcrumbs a {
+  color: var(--utsjr-navy);
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+}
+
+.breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbs [aria-current='page'] {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+/* ============================================================
+   Drawer (Tablet y Móvil < 1024px)
+   ============================================================ */
+@media (max-width: 1024px) {
+  .sidebar {
+    transform: translateX(-105%);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .app-main-wrapper {
+    margin-left: 0;
+    max-width: 100vw;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .top-header {
+    padding: 8px 14px;
+  }
+
+  .header-institution-sub {
+    display: none;
+  }
+
+  .main-content {
+    padding: 18px 14px 32px;
+  }
+
+  /* Overlay oscuro semitransparente que cierra al hacer clic fuera */
+  .sidebar-backdrop.open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(7, 31, 62, 0.6);
+    z-index: 35;
+    animation: fadeIn 0.2s ease;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ============================================================
+   Móvil compacto (<= 640px)
+   ============================================================ */
+@media (max-width: 640px) {
+  .header-institution-title {
+    font-size: 0.78rem;
+  }
+
+  .user-details {
+    display: none;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .user-pill {
+    flex: 1 1 auto;
+  }
+
+  #header-role-switch {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+
+  .top-header .btn-outline-danger {
+    flex: 1 1 auto;
+  }
+}

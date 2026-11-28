@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestor de Evidencias — SGAA UTSJR</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+  <input class="sr-only nav-toggle" type="checkbox" id="nav-toggle" aria-label="Abrir o cerrar menú de navegación" />
+
+  <div class="app">
+    <label class="backdrop" for="nav-toggle" aria-hidden="true"></label>
+    <aside class="sidebar" aria-label="Menú principal de auditorías">
+      <div class="brand">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A2E5C'/%3E%3Cpath d='M16 20h32v6H16zm0 10h24v6H16zm0 10h18v6H16z' fill='white'/%3E%3Ccircle cx='46' cy='43' r='9' fill='%23008F39'/%3E%3Cpath d='m42 43 3 3 5-6' stroke='white' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" alt="Logotipo institucional de la Universidad Tecnológica de San Juan del Río" />
+        <div><strong>SGAA UTSJR</strong><small>Auditorías Académicas</small></div>
+      </div>
+      <p class="nav-title">Módulos del Sistema</p>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="dashboard.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /></svg>Panel Principal</a></li>
+          <li><a href="auditorias.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4h6l2 3h3v13H4V7h3l2-3Z" /><path d="m9 14 2 2 4-4" /></svg>Auditorías</a></li>
+          <li><a href="evidencias.html" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 16V4m0 0L8 8m4-4 4 4M4 17v3h16v-3" /></svg>Gestor de Evidencias</a></li>
+          <li><a href="hallazgos.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg>Control de Hallazgos</a></li>
+          <li><a href="reportes.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4" /></svg>Reportes Ejecutivos</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer"><strong><span class="status-dot" aria-hidden="true"></span>Formatos admitidos</strong><p>PDF · DOCX · XLSX. Tamaño máximo 10 MB por archivo.</p></div>
+    </aside>
+
+    <div class="content-wrap">
+      <header class="top-header">
+        <div class="header-left">
+          <label class="hamburger" for="nav-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:20px;height:20px"><path d="M4 7h16M4 12h16M4 17h16" /></svg>Menú</label>
+          <span class="header-title">Universidad Tecnológica de San Juan del Río<span class="header-sub">Sistema Institucional de Calidad (ISO 9001 / CACEI)</span></span>
+        </div>
+        <div class="header-right">
+          <input class="sr-only" type="radio" name="font-scale" id="font-small" />
+          <input class="sr-only" type="radio" name="font-scale" id="font-normal" checked />
+          <input class="sr-only" type="radio" name="font-scale" id="font-large" />
+          <div class="font-controls" role="group" aria-label="Control de tamaño de texto">
+            <label for="font-small" title="Reducir texto al 90%">A-</label>
+            <label for="font-normal" title="Tamaño normal 100%">A</label>
+            <label for="font-large" title="Aumentar texto al 115%">A+</label>
+          </div>
+          <div class="user-pill"><span class="avatar" aria-hidden="true">SR</span><span class="user-details"><span class="user-name">Ing. Sofía A. Ramírez</span><span class="user-role">Docente/Auditado</span></span></div>
+          <a class="btn btn-sm btn-outline-danger" href="index.html" aria-label="Cerrar sesión actual">Cerrar Sesión</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content" tabindex="-1">
+        <nav class="breadcrumbs" aria-label="Migas de pan">
+          <ol><li><a href="dashboard.html">Inicio</a></li><li aria-current="page">Gestor de Evidencias</li></ol>
+        </nav>
+
+        <header class="page-header">
+          <div>
+            <h1 class="page-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 16V4m0 0L8 8m4-4 4 4M4 17v3h16v-3" /></svg>Gestor Integral de Evidencias</h1>
+            <p class="page-subtitle">Carga documental académica y administrativa bajo normas ISO 9001:2015 y CACEI.</p>
+          </div>
+        </header>
+
+        <div class="grid-side">
+          <!-- Formulario de carga -->
+          <section class="card" aria-labelledby="carga-title">
+            <div class="card-header"><h2 class="card-title" id="carga-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 16V4m0 0L8 8m4-4 4 4M4 17v3h16v-3" /></svg>Cargar Nueva Evidencia</h2><span>Límite máx. 10 MB</span></div>
+
+            <form action="evidencias.html" method="get">
+              <div class="form-group">
+                <label class="form-label" for="criterio">Criterio / Requisito Evaluado <span class="required" aria-hidden="true">*</span></label>
+                <select id="criterio" name="criterio" required aria-required="true">
+                  <option>3.2 Plan de Estudios (CACEI)</option>
+                  <option>3.1 Perfil de Egreso y Atributos (CACEI)</option>
+                  <option>4.1 Planta Académica y Certificaciones (CACEI)</option>
+                  <option>5.3 Laboratorios de Redes y Cómputo (CACEI)</option>
+                  <option>7.1.5 Recursos de Seguimiento y Medición (ISO 9001)</option>
+                  <option>8.5.1 Control de Prácticas en Talleres (ISO 9001)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="archivo">Archivo de Evidencia (.PDF, .DOCX, .XLSX) <span class="required" aria-hidden="true">*</span></label>
+                <label class="dropzone" for="archivo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 16V4m0 0L8 8m4-4 4 4M4 17v3h16v-3" /></svg>
+                  <span class="dz-title">Arrastra y suelta tu archivo aquí, o haz clic para explorar</span>
+                  <span class="dz-help">Formatos admitidos: <strong>.PDF, .DOCX, .XLSX</strong> — Máximo 10 MB</span>
+                  <input id="archivo" name="archivo" type="file" accept=".pdf,.docx,.xlsx" aria-describedby="archivo-help" />
+                </label>
+                <span class="help" id="archivo-help">Validación visual del prototipo: el navegador solo permitirá formatos .pdf, .docx y .xlsx.</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="observacion">Comentarios u Observaciones de Entrega</label>
+                <textarea id="observacion" name="observacion" placeholder="Indica folios, contexto o notas relevantes para el auditor..."></textarea>
+              </div>
+
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progreso de envío de evidencia">
+                <div class="progress-track"><span class="progress-fill navy" style="width:0%"></span></div><span class="progress-value">0%</span>
+              </div>
+              <p style="margin:12px 0 16px"><button class="btn btn-primary" type="submit" aria-label="Enviar evidencia a revisión"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:18px;height:18px"><path d="M12 16V4m0 0L8 8m4-4 4 4M4 17v3h16v-3" /></svg>Enviar Evidencia a Revisión</button></p>
+            </form>
+          </section>
+
+          <!-- Panel informativo -->
+          <section class="card" aria-labelledby="guia-title">
+            <div class="card-header"><h2 class="card-title" id="guia-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4" /></svg>Requisitos de Evidencias (CACEI / ISO 9001)</h2></div>
+            <div class="alert info" role="status" aria-live="polite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8h.01" /></svg><span>Cada documento debe incluir encabezado institucional vigente, firmas de autorización y código de control documental del SGC.</span></div>
+            <h3 style="font-size:0.96rem;color:var(--navy)">Criterios disponibles</h3>
+            <div class="list-item"><div><strong>3.1 Perfil de Egreso (CACEI)</strong><small>Auditoría CACEI TI · Pendiente</small></div></div>
+            <div class="list-item"><div><strong>4.1 Planta Académica (CACEI)</strong><small>Auditoría CACEI TI · En Revisión</small></div></div>
+            <div class="list-item"><div><strong>7.1.5 Recursos de Medición (ISO 9001)</strong><small>Auditoría ISO Mecatrónica · Cumple</small></div></div>
+            <div class="list-item"><div><strong>8.2 Vinculación Empresarial (ISO 9001)</strong><small>Auditoría ISO Administración · No Conformidad</small></div></div>
+          </section>
+        </div>
+
+        <!-- Historial de entregas -->
+        <section class="card" aria-labelledby="historial-title">
+          <div class="card-header"><h2 class="card-title" id="historial-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h9l4 4v14H6z" /></svg>Historial de Entregas</h2><span>5 registros</span></div>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Historial de evidencias entregadas">
+            <table>
+              <thead><tr><th scope="col">Archivo</th><th scope="col">Criterio</th><th scope="col">Fecha</th><th scope="col">Peso</th><th scope="col">Subido por</th><th scope="col">Estado</th><th scope="col">Acciones</th></tr></thead>
+              <tbody>
+                <tr><td>Matriz_Atributos_Egreso_ITI_2026.pdf</td><td>3.1 Perfil de Egreso (CACEI)</td><td>04 nov 2026</td><td>2.37 MB</td><td>Ing. Sofía Ramírez</td><td><span class="badge success" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="m8 12 3 3 5-6" /></svg></span>Aprobado</span></td><td><div class="row-actions"><a class="btn btn-sm btn-outline-danger" href="evidencias.html" aria-label="Eliminar evidencia Matriz_Atributos_Egreso_ITI_2026.pdf">Eliminar</a></div></td></tr>
+                <tr><td>Concentrado_Certificaciones_Docentes_TI.xlsx</td><td>4.1 Planta Académica (CACEI)</td><td>08 nov 2026</td><td>1.10 MB</td><td>Ing. Sofía Ramírez</td><td><span class="badge warning" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>Pendiente</span></td><td><div class="row-actions"><a class="btn btn-sm btn-success" href="evidencias.html" aria-label="Aprobar evidencia Concentrado_Certificaciones_Docentes_TI.xlsx">Aprobar</a><a class="btn btn-sm btn-outline-danger" href="evidencias.html" aria-label="Marcar no conformidad de Concentrado_Certificaciones_Docentes_TI.xlsx">No Conf.</a></div></td></tr>
+                <tr><td>Bitacora_Mantenimiento_LabRedes_Q3.docx</td><td>5.3 Laboratorios de Redes (CACEI)</td><td>09 nov 2026</td><td>844 KB</td><td>Ing. Sofía Ramírez</td><td><span class="badge danger" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg></span>No Conformidad</span></td><td><div class="row-actions"><a class="btn btn-sm btn-success" href="evidencias.html" aria-label="Aprobar evidencia Bitacora_Mantenimiento_LabRedes_Q3.docx">Aprobar</a><a class="btn btn-sm btn-outline-danger" href="evidencias.html" aria-label="Eliminar evidencia Bitacora_Mantenimiento_LabRedes_Q3.docx">Eliminar</a></div></td></tr>
+                <tr><td>Certificados_Calibracion_Multimetros_MEC.pdf</td><td>7.1.5 Recursos de Medición (ISO 9001)</td><td>02 nov 2026</td><td>3.76 MB</td><td>Dr. Ricardo Morales</td><td><span class="badge success" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="m8 12 3 3 5-6" /></svg></span>Aprobado</span></td><td><div class="row-actions"><a class="btn btn-sm btn-outline-danger" href="evidencias.html" aria-label="Eliminar evidencia Certificados_Calibracion_Multimetros_MEC.pdf">Eliminar</a></div></td></tr>
+                <tr><td>Convenios_Estadias_Administracion_2026.xlsx</td><td>8.2 Vinculación (ISO 9001)</td><td>10 nov 2026</td><td>1.51 MB</td><td>Mtra. Verónica Díaz</td><td><span class="badge warning" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>Pendiente</span></td><td><div class="row-actions"><a class="btn btn-sm btn-success" href="evidencias.html" aria-label="Aprobar evidencia Convenios_Estadias_Administracion_2026.xlsx">Aprobar</a><a class="btn btn-sm btn-outline-danger" href="evidencias.html" aria-label="Marcar no conformidad de Convenios_Estadias_Administracion_2026.xlsx">No Conf.</a></div></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="sr-only" role="status" aria-live="polite">Historial de evidencias cargado.</div>
+</body>
+</html>

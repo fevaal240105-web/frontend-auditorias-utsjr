@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Control de Hallazgos — SGAA UTSJR</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+  <input class="sr-only nav-toggle" type="checkbox" id="nav-toggle" aria-label="Abrir o cerrar menú de navegación" />
+
+  <div class="app">
+    <label class="backdrop" for="nav-toggle" aria-hidden="true"></label>
+    <aside class="sidebar" aria-label="Menú principal de auditorías">
+      <div class="brand">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A2E5C'/%3E%3Cpath d='M16 20h32v6H16zm0 10h24v6H16zm0 10h18v6H16z' fill='white'/%3E%3Ccircle cx='46' cy='43' r='9' fill='%23008F39'/%3E%3Cpath d='m42 43 3 3 5-6' stroke='white' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" alt="Logotipo institucional de la Universidad Tecnológica de San Juan del Río" />
+        <div><strong>SGAA UTSJR</strong><small>Auditorías Académicas</small></div>
+      </div>
+      <p class="nav-title">Módulos del Sistema</p>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="dashboard.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /></svg>Panel Principal</a></li>
+          <li><a href="auditorias.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4h6l2 3h3v13H4V7h3l2-3Z" /><path d="m9 14 2 2 4-4" /></svg>Auditorías</a></li>
+          <li><a href="evidencias.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 16V4m0 0L8 8m4-4 4 4M4 17v3h16v-3" /></svg>Gestor de Evidencias</a></li>
+          <li><a href="hallazgos.html" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg>Control de Hallazgos</a></li>
+          <li><a href="reportes.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4" /></svg>Reportes Ejecutivos</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer"><strong><span class="status-dot" aria-hidden="true"></span>Seguimiento normativo</strong><p>Mayor · Menor · Observación · Oportunidad de Mejora.</p></div>
+    </aside>
+
+    <div class="content-wrap">
+      <header class="top-header">
+        <div class="header-left">
+          <label class="hamburger" for="nav-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:20px;height:20px"><path d="M4 7h16M4 12h16M4 17h16" /></svg>Menú</label>
+          <span class="header-title">Universidad Tecnológica de San Juan del Río<span class="header-sub">Sistema Institucional de Calidad (ISO 9001 / CACEI)</span></span>
+        </div>
+        <div class="header-right">
+          <input class="sr-only" type="radio" name="font-scale" id="font-small" />
+          <input class="sr-only" type="radio" name="font-scale" id="font-normal" checked />
+          <input class="sr-only" type="radio" name="font-scale" id="font-large" />
+          <div class="font-controls" role="group" aria-label="Control de tamaño de texto">
+            <label for="font-small" title="Reducir texto al 90%">A-</label>
+            <label for="font-normal" title="Tamaño normal 100%">A</label>
+            <label for="font-large" title="Aumentar texto al 115%">A+</label>
+          </div>
+          <div class="user-pill"><span class="avatar" aria-hidden="true">CH</span><span class="user-details"><span class="user-name">Mtro. Carlos A. Hernández</span><span class="user-role">Auditor Líder/Interno</span></span></div>
+          <a class="btn btn-sm btn-outline-danger" href="index.html" aria-label="Cerrar sesión actual">Cerrar Sesión</a>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content" tabindex="-1">
+        <nav class="breadcrumbs" aria-label="Migas de pan">
+          <ol><li><a href="dashboard.html">Inicio</a></li><li aria-current="page">Control de Hallazgos</li></ol>
+        </nav>
+
+        <header class="page-header">
+          <div>
+            <h1 class="page-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg>Control y Seguimiento de Hallazgos</h1>
+            <p class="page-subtitle">Registro de no conformidades mayores, menores y observaciones con plan de acción correctiva.</p>
+          </div>
+        </header>
+
+        <div class="grid-side">
+          <section class="card" aria-labelledby="registro-title">
+            <div class="card-header"><h2 class="card-title" id="registro-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>Registrar Nuevo Hallazgo</h2></div>
+
+            <div class="alert warning" role="status" aria-live="polite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg><span>La edición de observaciones solo se permite mientras la auditoría permanece abierta.</span></div>
+
+            <form action="hallazgos.html" method="get">
+              <div class="form-group">
+                <label class="form-label" for="auditoria">Auditoría Vinculada <span class="required" aria-hidden="true">*</span></label>
+                <select id="auditoria" name="auditoria" required aria-required="true">
+                  <option>UTSJR-CACEI-TI-2026 — CACEI Ingeniería en TI</option>
+                  <option>UTSJR-ISO-MEC-2026 — ISO 9001 Mecatrónica</option>
+                  <option>UTSJR-ISO-ADM-2026 — ISO 9001 Administración</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="criterio-hal">Criterio o Cláusula Aplicable <span class="required" aria-hidden="true">*</span></label>
+                <input id="criterio-hal" name="criterio" type="text" value="5.3 Laboratorios de Redes y Cómputo (CACEI)" required aria-required="true" />
+              </div>
+              <div class="two-fields">
+                <div class="form-group">
+                  <label class="form-label" for="severidad">Nivel de Severidad <span class="required" aria-hidden="true">*</span></label>
+                  <select id="severidad" name="severidad" required aria-required="true">
+                    <option>No Conformidad Mayor</option>
+                    <option>No Conformidad Menor</option>
+                    <option>Observación</option>
+                    <option>Oportunidad de Mejora</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="fecha">Fecha Compromiso <span class="required" aria-hidden="true">*</span></label>
+                  <input id="fecha" name="fecha" type="date" min="2026-11-27" value="2026-12-15" required aria-required="true" />
+                  <span class="help">No se permiten fechas pasadas.</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="responsable">Docente o Área Responsable <span class="required" aria-hidden="true">*</span></label>
+                <input id="responsable" name="responsable" type="text" value="Ing. Sofía Alejandra Ramírez Cruz" required aria-required="true" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="descripcion">Descripción del Hallazgo <span class="required" aria-hidden="true">*</span></label>
+                <textarea id="descripcion" name="descripcion" placeholder="Describe los hechos verificados y la desviación respecto a la norma..." required aria-required="true"></textarea>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="accion">Acción Correctiva o Plan de Mitigación</label>
+                <textarea id="accion" name="accion" placeholder="Estrategia para subsanar la no conformidad..."></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:18px;height:18px"><path d="M12 5v14M5 12h14" /></svg>Registrar Hallazgo</button>
+            </form>
+          </section>
+
+          <section class="card" aria-labelledby="severidades-title">
+            <div class="card-header"><h2 class="card-title" id="severidades-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg>Niveles de Severidad Normativa</h2></div>
+            <div class="list-item" style="display:block;background:var(--danger-bg);border-color:var(--danger-border)"><span class="badge danger" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg></span>No Conformidad Mayor</span><p style="margin:8px 0 0;color:var(--danger-text);font-size:0.86rem">Ausencia de un requisito obligatorio que compromete la calidad del programa o la integridad de los estudiantes.</p></div>
+            <div class="list-item" style="display:block;background:var(--warning-bg);border-color:var(--warning-border)"><span class="badge warning" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>No Conformidad Menor</span><p style="margin:8px 0 0;color:var(--warning-text);font-size:0.86rem">Falla aislada o desvío procedural sin riesgo sistémico para el proceso académico.</p></div>
+            <div class="list-item" style="display:block;background:var(--info-bg);border-color:var(--info-border)"><span class="badge info" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8h.01" /></svg></span>Observación / Mejora</span><p style="margin:8px 0 0;color:var(--info-text);font-size:0.86rem">Situación conforme con oportunidades de optimización para futuros ciclos.</p></div>
+          </section>
+        </div>
+
+        <section class="card" aria-labelledby="listado-title">
+          <div class="card-header"><h2 class="card-title" id="listado-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" /></svg>Listado de No Conformidades</h2><span>4 registros</span></div>
+          <div class="filters" aria-label="Filtros de hallazgos">
+            <div class="form-group"><label class="form-label" for="buscar-hal">Buscar hallazgo</label><input id="buscar-hal" type="search" placeholder="Folio, criterio o responsable..." /></div>
+            <div class="form-group"><label class="form-label" for="filtro-sev">Severidad</label><select id="filtro-sev"><option>Todas</option><option>No Conformidad Mayor</option><option>No Conformidad Menor</option><option>Observación</option></select></div>
+            <div class="form-group"><label class="form-label" for="filtro-est">Estatus</label><select id="filtro-est"><option>Todos</option><option>Abierto</option><option>En Seguimiento</option><option>Cerrado</option></select></div>
+          </div>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Tabla de hallazgos registrados">
+            <table>
+              <thead><tr><th scope="col">Folio</th><th scope="col">Criterio y Auditoría</th><th scope="col">Severidad</th><th scope="col">Descripción / Acción</th><th scope="col">Responsable</th><th scope="col">Compromiso</th><th scope="col">Estatus</th><th scope="col">Acciones</th></tr></thead>
+              <tbody>
+                <tr><td><strong>HAL-2026-01</strong></td><td>5.3 Laboratorios de Redes (CACEI)<small>UTSJR-CACEI-TI-2026</small></td><td><span class="badge danger" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg></span>No Conformidad Mayor</span></td><td>Sin registros actualizados de mantenimiento preventivo y respaldo eléctrico (UPS).<small>Acción: ejecutar protocolo y adjuntar bitácora.</small></td><td>Ing. Sofía Ramírez</td><td>28 nov 2026</td><td><span class="badge danger" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg></span>Abierto</span></td><td><div class="row-actions"><a class="btn btn-sm btn-secondary" href="hallazgos.html" aria-label="Editar hallazgo HAL-2026-01">Editar</a><a class="btn btn-sm btn-outline-danger" href="hallazgos.html" aria-label="Eliminar hallazgo HAL-2026-01">Eliminar</a></div></td></tr>
+                <tr><td><strong>HAL-2026-02</strong></td><td>8.2 Vinculación Empresarial (ISO 9001)<small>UTSJR-ISO-ADM-2026</small></td><td><span class="badge warning" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>No Conformidad Menor</span></td><td>Tres expedientes carecen de firma del asesor empresarial (F-VIN-04).<small>Acción: recabar firmas y resguardar PDF.</small></td><td>Mtra. Verónica Díaz</td><td>03 dic 2026</td><td><span class="badge info" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6z" /></svg></span>En Seguimiento</span></td><td><div class="row-actions"><a class="btn btn-sm btn-secondary" href="hallazgos.html" aria-label="Editar hallazgo HAL-2026-02">Editar</a><a class="btn btn-sm btn-outline-danger" href="hallazgos.html" aria-label="Eliminar hallazgo HAL-2026-02">Eliminar</a></div></td></tr>
+                <tr><td><strong>HAL-2026-03</strong></td><td>8.5.1 Control de Talleres (ISO 9001)<small>UTSJR-ISO-MEC-2026</small></td><td><span class="badge info" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8h.01" /></svg></span>Observación</span></td><td>Homologar versión de listas de cotejo de seguridad industrial.<small>Acción: actualizar señalética Rev. 04.</small></td><td>Dr. Ricardo Morales</td><td>25 nov 2026</td><td><span class="badge danger" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 2 20h20L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg></span>Abierto</span></td><td><div class="row-actions"><a class="btn btn-sm btn-secondary" href="hallazgos.html" aria-label="Editar hallazgo HAL-2026-03">Editar</a><a class="btn btn-sm btn-outline-danger" href="hallazgos.html" aria-label="Eliminar hallazgo HAL-2026-03">Eliminar</a></div></td></tr>
+                <tr><td><strong>HAL-2026-04</strong></td><td>6.1 Mejora Continua y Egresados (CACEI)<small>UTSJR-CACEI-PI-2026</small></td><td><span class="badge neutral" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="m8 12 3 3 5-6" /></svg></span>Oportunidad de Mejora</span></td><td>Integrar encuesta anual de empleadores al tablero de indicadores.<small>Acción: aplicada con 84% de respuesta.</small></td><td>Ing. Héctor Solís</td><td>01 oct 2026</td><td><span class="badge success" role="status"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="m8 12 3 3 5-6" /></svg></span>Cerrado</span></td><td><div class="row-actions"><a class="btn btn-sm btn-secondary" href="reportes.html" aria-label="Ver reporte del hallazgo HAL-2026-04">Ver Reporte</a></div></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="sr-only" role="status" aria-live="polite">Listado de hallazgos cargado.</div>
+</body>
+</html>
